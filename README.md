@@ -14,6 +14,10 @@ It uses the Breeze Dark palette, Noto Sans text and white Breeze icons.
 | --- | --- |
 | ![Settings](screenshots/03-settings.png) | ![Volume](screenshots/04-volume.png) |
 
+| Cover Flow | Songs |
+| --- | --- |
+| ![Cover Flow](screenshots/05-cover-flow.png) | ![Songs](screenshots/06-songs.png) |
+
 ## About
 
 This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme:
