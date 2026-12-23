@@ -44,7 +44,6 @@ BreezePlasmaDark/
   fonts/             Noto Sans Regular and SemiBold, with the OFL licence
   LICENSE.txt        licence and credits
 screenshots/         preview pictures of the skin
-make_screenshots.py  helper that builds screenshots/ from a Reborn preview render
 ```
 
 ## Notes
