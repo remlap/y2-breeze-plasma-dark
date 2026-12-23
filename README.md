@@ -55,7 +55,7 @@ make_screenshots.py  helper that builds screenshots/ from a Reborn preview rende
 ## Contributors
 
 - **remlap** — creator and maintainer
-- **Buffy** (Freebuff coding agent) — AI contributor: layout, icons, skin code and preview screenshots
+  - **Buffy** (Freebuff coding agent) — AI contributor: layout, icons, skin code and preview screenshots
 
 ## Credits and licence
 
