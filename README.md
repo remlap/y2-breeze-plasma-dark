@@ -3,6 +3,9 @@
 A KDE Breeze Plasma Dark skin for the **Y2Reborn** music player firmware.
 It uses the Breeze Dark palette, Noto Sans text and white Breeze icons.
 
+> **Warning: this skin is vibe coded.**
+> Most of it was written with an AI coding tool and has had light manual review. It was checked with the Reborn preview tool, but not fully tested on a physical player. Expect possible bugs or rough edges, and check the skin on your player before you rely on it.
+
 | Home | Now Playing |
 | --- | --- |
 | ![Home](screenshots/01-home.png) | ![Now Playing](screenshots/02-now-playing.png) |
