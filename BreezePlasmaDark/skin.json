@@ -1386,34 +1386,34 @@
       {
         "type": "icon",
         "if": "output_headphones",
-        "x": 20,
-        "y": 314,
-        "size": 18,
+        "x": 2,
+        "y": 315,
+        "size": 16,
         "icon": "headphones",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "output_speaker",
-        "x": 20,
-        "y": 314,
-        "size": 18,
+        "x": 2,
+        "y": 315,
+        "size": 16,
         "icon": "speaker",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "output_bluetooth",
-        "x": 20,
-        "y": 314,
-        "size": 18,
+        "x": 2,
+        "y": 315,
+        "size": 16,
         "icon": "bluetooth",
         "color": "text"
       },
       {
         "type": "text",
         "if": "!sleep",
-        "x": 44,
+        "x": 21,
         "y": 312,
         "w": 280,
         "h": 22,
@@ -1425,7 +1425,7 @@
       {
         "type": "text",
         "if": "sleep",
-        "x": 44,
+        "x": 21,
         "y": 312,
         "w": 280,
         "h": 22,
@@ -1436,7 +1436,7 @@
       },
       {
         "type": "text",
-        "x": 338,
+        "x": 339,
         "y": 312,
         "w": 120,
         "h": 22,
