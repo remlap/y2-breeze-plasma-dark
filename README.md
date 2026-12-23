@@ -1,0 +1,57 @@
+# Breeze Plasma Dark — skin for Y2Reborn
+
+A KDE Breeze Plasma Dark skin for the **Y2Reborn** music player firmware.
+It uses the Breeze Dark palette, Noto Sans text and white Breeze icons.
+
+| Home | Now Playing |
+| --- | --- |
+| ![Home](screenshots/01-home.png) | ![Now Playing](screenshots/02-now-playing.png) |
+| Settings | Volume |
+| ![Settings](screenshots/03-settings.png) | ![Volume](screenshots/04-volume.png) |
+
+## About
+
+This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme:
+
+- **Colours:** Breeze Dark window, view and surface greys, `#FCFCFC` text and the Breeze blue `#3DAEE9` for selection, bars and active state.
+- **Fonts:** Noto Sans Regular and SemiBold at seven sizes (13, 15, 17, 19 and 22 px).
+- **Icons:** white Breeze icons, tinted by the skin so they take the right colour on every screen.
+- **Layout:** two-pane Home with cover and playing info, a full Now Playing page with artwork, quality line and output status, a landscape volume bar with a horn icon, and styled list rows, menus, dialogs, sheets, toasts and keyboard.
+
+## Screens covered
+
+Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genres, folders), Album, Cover Flow, track scrub, Settings and its parts, menus, dialogs, toasts, volume overlay and the on-screen keyboard.
+
+## Install
+
+1. Download `BreezePlasmaDark.zip` and unpack it.
+2. Copy the whole `BreezePlasmaDark` folder into the `Skins` folder on Internal Storage or on the SD card.
+3. On the player, open **Settings → Display & Skin → Skin** and pick **Breeze Plasma Dark**.
+
+After you change any file inside the skin, copy the folder again and pick the skin again. Reborn reads the files when the skin is selected.
+
+## Files
+
+```
+BreezePlasmaDark/
+  skin.json          the whole skin: palette, fonts, images, parts, icons, screens
+  images/            white PNG icons and pictures (Breeze style)
+  fonts/             Noto Sans Regular and SemiBold, with the OFL licence
+  LICENSE.txt        licence and credits
+screenshots/         preview pictures of the skin
+make_screenshots.py  helper that builds screenshots/ from a Reborn preview render
+```
+
+## Notes
+
+- The screenshots were rendered with the Reborn preview tool, not taken on a player. Cover art in them is placeholder art from the tool.
+- The battery icon is drawn as a picture plus a bar; the fill bar shows the real battery level on the player.
+- `images/tick.png` is an invisible two-frame picture used on Home so the remaining-time text redraws every second, because Reborn only redraws other screens on state changes.
+- Only tested with the Reborn preview tool. Please report if a screen looks wrong on a real player.
+
+## Credits and licence
+
+- **Breeze Dark colours** come from the KDE Breeze project: <https://invent.kde.org/plasma/breeze>.
+- **Icons** are rasterised from the KDE Breeze icon theme and recoloured white: <https://invent.kde.org/frameworks/breeze-icons>. Breeze icons are licensed under the GNU LGPL v2.1 or later; see `BreezePlasmaDark/images/COPYING.LIB`.
+- **Fonts:** Noto Sans, licensed under the SIL Open Font License 1.1; see `BreezePlasmaDark/fonts/OFL.txt`.
+- The skin files themselves are released under CC0 1.0. See `BreezePlasmaDark/LICENSE.txt`.
