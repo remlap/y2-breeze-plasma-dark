@@ -29,7 +29,7 @@ Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genre
 
 ## Install
 
-1. Download `BreezePlasmaDark.zip` and unpack it.
+1. Download `BreezePlasmaDark.zip` from the [latest release](https://github.com/remlap/y2-breeze-plasma-dark/releases/latest) and unpack it.
 2. Copy the whole `BreezePlasmaDark` folder into the `Skins` folder on Internal Storage or on the SD card.
 3. On the player, open **Settings → Display & Skin → Skin** and pick **Breeze Plasma Dark**.
 
