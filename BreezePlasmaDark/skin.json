@@ -2103,6 +2103,16 @@
         "color": "text",
         "scroll": true
       }
+    ],
+    "display": [
+      {
+        "type": "native",
+        "part": "screen"
+      },
+      {
+        "type": "part",
+        "name": "titlebar"
+      }
     ]
   }
 }
