@@ -170,7 +170,7 @@
         "y": 9,
         "size": 18,
         "icon": "back",
-        "color": "muted"
+        "color": "text"
       },
       {
         "type": "text",
@@ -294,7 +294,7 @@
         "y": 11,
         "size": 20,
         "icon": "play",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -303,7 +303,7 @@
         "y": 11,
         "size": 20,
         "icon": "shuffle",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "text",
@@ -361,7 +361,7 @@
         "y": 12,
         "size": 18,
         "icon": "note",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -370,7 +370,7 @@
         "y": 13,
         "size": 16,
         "icon": "chevron",
-        "color": "dim"
+        "color": "text"
       },
       {
         "type": "rect",
@@ -431,7 +431,7 @@
         "y": 11,
         "size": 20,
         "icon": "check",
-        "color": "accent"
+        "color": "text"
       }
     ],
     "row_focused": [
@@ -686,7 +686,7 @@
         "y": 10,
         "size": 16,
         "icon": "chevron",
-        "color": "dim"
+        "color": "text"
       },
       {
         "type": "rect",
@@ -747,7 +747,7 @@
         "y": 8,
         "size": 20,
         "icon": "check",
-        "color": "accent"
+        "color": "text"
       }
     ],
     "sheet_row_focused": [
@@ -953,7 +953,7 @@
         "y": 112,
         "size": 36,
         "icon": "folder",
-        "color": "dim"
+        "color": "text"
       },
       {
         "type": "text",
@@ -1114,7 +1114,7 @@
         "y": 104,
         "size": 36,
         "icon": "note",
-        "color": "dim"
+        "color": "text"
       },
       {
         "type": "bar",
@@ -1281,7 +1281,7 @@
         "y": 182,
         "size": 18,
         "icon": "eq",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1290,7 +1290,7 @@
         "y": 182,
         "size": 18,
         "icon": "normalise",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1299,7 +1299,7 @@
         "y": 182,
         "size": 18,
         "icon": "crossfade",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1308,7 +1308,7 @@
         "y": 182,
         "size": 18,
         "icon": "gapless",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1317,7 +1317,7 @@
         "y": 180,
         "size": 22,
         "icon": "shuffle",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1326,7 +1326,7 @@
         "y": 180,
         "size": 22,
         "icon": "repeat_one",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1335,7 +1335,7 @@
         "y": 180,
         "size": 22,
         "icon": "repeat",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "bar",
@@ -1390,7 +1390,7 @@
         "y": 314,
         "size": 18,
         "icon": "headphones",
-        "color": "dim"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1399,7 +1399,7 @@
         "y": 314,
         "size": 18,
         "icon": "speaker",
-        "color": "dim"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1408,7 +1408,7 @@
         "y": 314,
         "size": 18,
         "icon": "bluetooth",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "text",
@@ -1910,7 +1910,7 @@
         "y": 100,
         "size": 26,
         "icon": "warning",
-        "color": "danger"
+        "color": "text"
       },
       {
         "type": "icon",
@@ -1919,7 +1919,7 @@
         "y": 100,
         "size": 26,
         "icon": "info",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "text",
@@ -2015,7 +2015,7 @@
         "y": 311,
         "size": 18,
         "icon": "info",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "text",
