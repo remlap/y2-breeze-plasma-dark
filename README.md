@@ -4,7 +4,7 @@ A KDE Breeze Plasma Dark skin for the **Y2Reborn** music player firmware.
 It uses the Breeze Dark palette, Noto Sans text and white Breeze icons.
 
 > **Warning: this skin is vibe coded.**
-> Most of it was written with an AI coding tool and has had light manual review. It was checked with the Reborn preview tool, but not fully tested on a physical player. Expect possible bugs or rough edges, and check the skin on your player before you rely on it.
+> Most of it was written with an AI coding tool and has had light manual review. It was checked with the Reborn preview tool and tested on a real player, but not every page has been tested on the device. Expect possible bugs or rough edges, and check the skin on your player before you rely on it.
 
 | Home | Now Playing |
 | --- | --- |
@@ -52,7 +52,7 @@ make_screenshots.py  helper that builds screenshots/ from a Reborn preview rende
 - The screenshots were rendered with the Reborn preview tool, not taken on a player. Cover art in them is placeholder art from the tool.
 - The battery icon is drawn as a picture plus a bar; the fill bar shows the real battery level on the player.
 - `images/tick.png` is an invisible two-frame picture used on Home so the remaining-time text redraws every second, because Reborn only redraws other screens on state changes.
-- Only tested with the Reborn preview tool. Please report if a screen looks wrong on a real player.
+- Tested on a real player, but not every page. Please report if a screen looks wrong on your player.
 
 ## Contributors
 
