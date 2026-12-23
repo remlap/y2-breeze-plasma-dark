@@ -9,7 +9,9 @@ It uses the Breeze Dark palette, Noto Sans text and white Breeze icons.
 | Home | Now Playing |
 | --- | --- |
 | ![Home](screenshots/01-home.png) | ![Now Playing](screenshots/02-now-playing.png) |
+
 | Settings | Volume |
+| --- | --- |
 | ![Settings](screenshots/03-settings.png) | ![Volume](screenshots/04-volume.png) |
 
 ## About
