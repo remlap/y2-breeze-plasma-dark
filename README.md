@@ -47,7 +47,6 @@ BreezePlasmaDark/
   images/            white PNG icons and pictures (Breeze style)
   fonts/             Noto Sans Regular and SemiBold, with the OFL licence
   LICENSE.txt        licence and credits
-screenshots/         preview pictures of the skin
 ```
 
 ## Notes
