@@ -52,6 +52,11 @@ make_screenshots.py  helper that builds screenshots/ from a Reborn preview rende
 - `images/tick.png` is an invisible two-frame picture used on Home so the remaining-time text redraws every second, because Reborn only redraws other screens on state changes.
 - Only tested with the Reborn preview tool. Please report if a screen looks wrong on a real player.
 
+## Contributors
+
+- **remlap** — creator and maintainer
+- **Buffy** (Freebuff coding agent) — AI contributor: layout, icons, skin code and preview screenshots
+
 ## Credits and licence
 
 - **Breeze Dark colours** come from the KDE Breeze project: <https://invent.kde.org/plasma/breeze>.
