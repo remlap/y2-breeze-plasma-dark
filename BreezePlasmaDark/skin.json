@@ -1513,7 +1513,7 @@
         "type": "icon",
         "if": "sleep",
         "x": 222,
-        "y": 217,
+        "y": 214,
         "size": 18,
         "icon": "moon",
         "color": "text"
