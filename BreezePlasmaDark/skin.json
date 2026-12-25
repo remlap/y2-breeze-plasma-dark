@@ -450,6 +450,16 @@
     "row_focused": [
       {
         "type": "rect",
+        "if": "scrollbar",
+        "x": 0,
+        "y": 0,
+        "w": 474,
+        "h": 42,
+        "color": "accent"
+      },
+      {
+        "type": "rect",
+        "if": "!scrollbar",
         "x": 0,
         "y": 0,
         "w": 480,
@@ -1247,6 +1257,7 @@
       },
       {
         "type": "text",
+        "if": "!favorite",
         "x": 226,
         "y": 52,
         "w": 234,
@@ -1255,6 +1266,27 @@
         "font": "head",
         "color": "text",
         "scroll": true
+      },
+      {
+        "type": "text",
+        "if": "favorite",
+        "x": 226,
+        "y": 52,
+        "w": 206,
+        "h": 38,
+        "text": "{title}",
+        "font": "head",
+        "color": "text",
+        "scroll": true
+      },
+      {
+        "type": "icon",
+        "if": "favorite",
+        "x": 438,
+        "y": 60,
+        "size": 20,
+        "icon": "heart",
+        "color": "text"
       },
       {
         "type": "text",
@@ -1491,25 +1523,33 @@
         "color": "text"
       },
       {
+        "type": "icon",
+        "if": "sleep",
+        "x": 226,
+        "y": 217,
+        "size": 18,
+        "icon": "moon",
+        "color": "muted"
+      },
+      {
         "type": "text",
-        "if": "!sleep",
+        "if": "sleep",
+        "x": 250,
+        "y": 212,
+        "w": 210,
+        "h": 22,
+        "text": "{sleep}",
+        "font": "body",
+        "color": "muted",
+        "scroll": true
+      },
+      {
+        "type": "text",
         "x": 44,
         "y": 312,
         "w": 280,
         "h": 22,
         "text": "{output}",
-        "font": "body",
-        "color": "dim",
-        "scroll": true
-      },
-      {
-        "type": "text",
-        "if": "sleep",
-        "x": 44,
-        "y": 312,
-        "w": 280,
-        "h": 22,
-        "text": "{output} · {sleep}",
         "font": "body",
         "color": "dim",
         "scroll": true
