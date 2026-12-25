@@ -443,20 +443,22 @@
       {
         "type": "rect",
         "if": "scrollbar",
-        "x": 0,
-        "y": 0,
-        "w": 474,
-        "h": 42,
-        "color": "accent"
+        "x": 6,
+        "y": 4,
+        "w": 462,
+        "h": 34,
+        "color": "accent",
+        "radius": 6
       },
       {
         "type": "rect",
         "if": "!scrollbar",
-        "x": 0,
-        "y": 0,
-        "w": 480,
-        "h": 42,
-        "color": "accent"
+        "x": 6,
+        "y": 4,
+        "w": 468,
+        "h": 34,
+        "color": "accent",
+        "radius": 6
       },
       {
         "type": "art",
