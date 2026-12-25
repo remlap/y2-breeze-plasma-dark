@@ -2078,9 +2078,9 @@
       {
         "type": "rect",
         "if": "error",
-        "x": 80,
+        "x": 100,
         "y": 300,
-        "w": 320,
+        "w": 280,
         "h": 40,
         "radius": 20,
         "color": "danger"
@@ -2088,9 +2088,9 @@
       {
         "type": "rect",
         "if": "!error",
-        "x": 80,
+        "x": 100,
         "y": 300,
-        "w": 320,
+        "w": 280,
         "h": 40,
         "radius": 20,
         "color": "surface"
@@ -2098,9 +2098,9 @@
       {
         "type": "rect",
         "if": "!error",
-        "x": 80,
+        "x": 100,
         "y": 300,
-        "w": 320,
+        "w": 280,
         "h": 40,
         "radius": 20,
         "color": "border",
@@ -2109,7 +2109,7 @@
       {
         "type": "icon",
         "if": "error",
-        "x": 94,
+        "x": 114,
         "y": 311,
         "size": 18,
         "icon": "warning",
@@ -2118,7 +2118,7 @@
       {
         "type": "icon",
         "if": "!error",
-        "x": 94,
+        "x": 114,
         "y": 311,
         "size": 18,
         "icon": "info",
@@ -2126,9 +2126,9 @@
       },
       {
         "type": "text",
-        "x": 120,
+        "x": 140,
         "y": 300,
-        "w": 266,
+        "w": 226,
         "h": 40,
         "text": "{message}",
         "font": "body",
