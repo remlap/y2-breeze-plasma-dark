@@ -1311,7 +1311,16 @@
       },
       {
         "type": "icon",
-        "if": "normalise",
+        "if": "normalise & !eq",
+        "x": 226,
+        "y": 182,
+        "size": 18,
+        "icon": "normalise",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "normalise & eq",
         "x": 250,
         "y": 182,
         "size": 18,
@@ -1320,7 +1329,25 @@
       },
       {
         "type": "icon",
-        "if": "crossfade",
+        "if": "crossfade & !eq & !normalise",
+        "x": 226,
+        "y": 182,
+        "size": 18,
+        "icon": "crossfade",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "crossfade & eq & !normalise | crossfade & !eq & normalise",
+        "x": 250,
+        "y": 182,
+        "size": 18,
+        "icon": "crossfade",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "crossfade & eq & normalise",
         "x": 274,
         "y": 182,
         "size": 18,
@@ -1329,8 +1356,8 @@
       },
       {
         "type": "icon",
-        "if": "gapless & !crossfade",
-        "x": 298,
+        "if": "gapless & !crossfade & !eq & !normalise",
+        "x": 226,
         "y": 182,
         "size": 18,
         "icon": "gapless",
@@ -1338,8 +1365,35 @@
       },
       {
         "type": "icon",
-        "if": "shuffle",
+        "if": "gapless & !crossfade & eq & !normalise | gapless & !crossfade & !eq & normalise",
+        "x": 250,
+        "y": 182,
+        "size": 18,
+        "icon": "gapless",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "gapless & !crossfade & eq & normalise",
+        "x": 274,
+        "y": 182,
+        "size": 18,
+        "icon": "gapless",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "shuffle & repeat | shuffle & repeat_one",
         "x": 414,
+        "y": 180,
+        "size": 22,
+        "icon": "shuffle",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "shuffle & !repeat & !repeat_one",
+        "x": 438,
         "y": 180,
         "size": 22,
         "icon": "shuffle",
