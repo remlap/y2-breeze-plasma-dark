@@ -26,7 +26,7 @@ This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme
 - **Fonts:** Noto Sans Regular and SemiBold at five sizes: small (13), body (15), label (17), title (19) and head (22) px.
 - **Lines and corners:** 1 px `line` for separators inside lists and cards, `border` only for outlines around cards and panels. Corner radius is 4 for small items (row art, check boxes), 6 for highlights and buttons, 8 for cover art and switch tracks, and 10 for cards, sheets and dialogs.
 - **Layout:** two-pane Home with cover and playing info, a full Now Playing page with artwork, quality line and output status, a landscape volume bar with a horn icon, and styled list rows, menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow).
-- **Highlight rule:** the Home menu and slide-up menus use a rounded blue highlight inset from the panel edge. Full-width lists use a square blue bar that stops at the left edge of the scrollbar, and spans the full width when no scrollbar shows.
+- **Highlight rule:** the selected row on Home, slide-up menus and list menus is a rounded blue block, inset from the edges with radius 6. In lists it stops 6 px before the scrollbar, or 6 px before the right edge when no scrollbar shows.
 - **Icons:** white Breeze icons, tinted by the skin so they take the right colour on every screen.
 
 ## Screens covered
