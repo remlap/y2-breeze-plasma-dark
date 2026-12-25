@@ -1299,25 +1299,25 @@
       },
       {
         "type": "text",
-        "x": 222,
+        "x": 300,
         "y": 152,
-        "w": 164,
+        "w": 160,
         "h": 20,
         "text": "{quality}",
         "font": "small",
         "color": "muted",
-        "scroll": true
+        "scroll": true,
+        "align": "right"
       },
       {
         "type": "text",
-        "x": 360,
+        "x": 222,
         "y": 152,
-        "w": 100,
+        "w": 74,
         "h": 20,
         "text": "{year}",
         "font": "small",
-        "color": "muted",
-        "align": "right"
+        "color": "muted"
       },
       {
         "type": "icon",
