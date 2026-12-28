@@ -161,7 +161,7 @@
         "y": 11,
         "size": 14,
         "icon": "folder",
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "text",
@@ -854,6 +854,14 @@
     "page_row": [
       {
         "type": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 36,
+        "color": "bg"
+      },
+      {
+        "type": "rect",
         "if": "current",
         "x": 0,
         "y": 0,
@@ -1066,6 +1074,14 @@
       }
     ],
     "page_row_focused": [
+      {
+        "type": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 36,
+        "color": "bg"
+      },
       {
         "type": "rect",
         "if": "scrollbar",
@@ -4222,6 +4238,50 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
+      }
+    ],
+    "equalizer": [
+      {
+        "type": "native",
+        "part": "screen"
+      },
+      {
+        "type": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 266,
+        "color": "bg"
+      },
+      {
+        "type": "part",
+        "name": "titlebar"
+      },
+      {
+        "type": "list",
+        "x": 0,
+        "y": 40,
+        "w": 480,
+        "rows": 8,
+        "row_height": 36,
+        "row": [
+          {
+            "type": "part",
+            "name": "page_row"
+          }
+        ],
+        "focused": [
+          {
+            "type": "part",
+            "name": "page_row_focused"
+          }
+        ],
+        "scrollbar": {
+          "x": 474,
+          "w": 4,
+          "track": "clear",
+          "thumb": "dim"
+        }
       }
     ]
   }
