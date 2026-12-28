@@ -26,15 +26,19 @@ All screenshots show the current skin.
 | --- | --- |
 | ![Scrub](screenshots/07-scrub.png) | ![Menu](screenshots/08-menu.png) |
 
+| Folders | Folder |
+| --- | --- |
+| ![Folders](screenshots/09-folders.png) | ![Folder](screenshots/10-folder.png) |
+
 ## About
 
 This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme:
 
-- **Colours:** Breeze Dark window, view and surface greys, `#FCFCFC` text and the Breeze blue `#3DAEE9` for selection, bars and active state. Main text and titles use `text`, subtitles and hints use `muted`, and `dim` is kept for inactive controls such as a switch that is off. Focused rows use `bg` on the blue highlight so their text stays readable.
+- **Colours:** exact Breeze Dark greys: `#1B1E20` for the view, `#232629` for the window and panes, and `#31363B` for buttons and headers, with `#FCFCFC` text and the Breeze blue `#3DAEE9` for selection, bars and active state. Main text and titles use `text`, subtitles and hints use `muted`, and `dim` is kept for inactive controls such as a switch that is off. Focused rows use a rounded blue highlight with dark text. The Home Places pane uses a darker blue `#235A7A` with white text, like Dolphin.
 - **Fonts:** Noto Sans Regular and SemiBold at five sizes: small (13), body (15), label (17), title (19) and head (22) px.
 - **Lines and corners:** 1 px `line` for separators inside lists and cards, `border` only for outlines around cards and panels. Corner radius is 4 for small items (row art, check boxes), 6 for highlights and buttons, 8 for cover art and switch tracks, and 10 for cards, sheets and dialogs.
-- **Layout:** two-pane Home with cover and playing info, a full Now Playing page with artwork, quality line and output status, a landscape volume bar with a horn icon, and styled list rows, menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow).
-- **Highlight rule:** the selected row on Home, slide-up menus and list menus is a rounded blue block, inset from the edges with radius 6. In lists it stops 6 px before the scrollbar, or 6 px before the right edge when no scrollbar shows.
+- **Layout:** a Dolphin-style top bar with a rounded location bar, a `Places` Home pane with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music and folder lists look like Dolphin's Details view: a `Name` / `Details` header, 35 px rows, and a bottom position bar. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow).
+- **Highlight rule:** the selected row in lists, on the Home Places pane and in slide-up menus is an inset rounded blue block with radius 6. The Places row uses the darker blue with white text. In lists it stops before the scrollbar, or 6 px before the right edge when no scrollbar shows.
 - **Icons:** white Breeze icons, tinted by the skin so they take the right colour on every screen.
 
 ## Screens covered
@@ -45,18 +49,24 @@ Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genre
 
 The current version is **1.2**.
 
-1. Download `BreezePlasmaDark.zip` from the [latest release](https://github.com/remlap/y2-breeze-plasma-dark/releases/latest) and unpack it.
-2. Copy the whole `BreezePlasmaDark` folder into the `Skins` folder on Internal Storage or on the SD card.
+There are no release downloads. Get the skin from the repo:
+
+1. Open the [repo page](https://github.com/remlap/y2-breeze-plasma-dark), click the green **Code** button, then **Download ZIP** and unpack it. Or run `git clone https://github.com/remlap/y2-breeze-plasma-dark.git`.
+2. Copy the whole `BreezePlasmaDark` folder from inside the repo into the `Skins` folder on Internal Storage or on the SD card.
 3. On the player, open **Settings → Display & Skin → Skin** and pick **Breeze Plasma Dark**.
 
 After you change any file inside the skin, copy the folder again and pick the skin again. Reborn reads the files when the skin is selected.
 
 ## Changelog
 
-All releases are on the [releases page](https://github.com/remlap/y2-breeze-plasma-dark/releases).
+Changes in each version:
 
 ### 1.2
 
+- Breeze Dark look: exact KDE colours, a `Places` Home pane, a rounded location bar in the top bar, and Dolphin-style `Name` / `Details` headers with a bottom position bar on music and folder lists.
+- Compact 35 px list rows with regular text, Breeze check boxes, and white text on the selected menu row.
+- Top bar clock and status icons are white, with the clock at the right edge after the status icons. Home's playing panel, Now Playing and Cover Flow text is all white.
+- Folders screen rows show Breeze drive, SD card and folder icons; the battery icon comes from the Breeze SVG.
 - One set of colours, lines, corners, fonts and padding across the screens.
 - The focus highlight on list menus is rounded. Check boxes sit clear of the highlight edge.
 - Focused rows use dark text on the blue highlight so the text stays readable.
