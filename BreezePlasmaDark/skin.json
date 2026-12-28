@@ -154,20 +154,11 @@
         "stroke": 1
       },
       {
-        "type": "icon",
-        "if": "back & screen_folders",
-        "x": 48,
-        "y": 11,
-        "size": 14,
-        "icon": "folder",
-        "color": "text"
-      },
-      {
         "type": "text",
         "if": "back & screen_folders",
-        "x": 68,
+        "x": 54,
         "y": 5,
-        "w": 164,
+        "w": 178,
         "h": 26,
         "text": "{screen}",
         "font": "body",
@@ -353,33 +344,6 @@
         "radius": 4
       },
       {
-        "type": "icon",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all & first",
-        "x": 16,
-        "y": 8,
-        "size": 18,
-        "icon": "drive",
-        "color": "muted"
-      },
-      {
-        "type": "icon",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all & last & !first & !has_detail",
-        "x": 16,
-        "y": 8,
-        "size": 18,
-        "icon": "sd",
-        "color": "muted"
-      },
-      {
-        "type": "icon",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all & !first & !last | screen_folders & !row_art & !numbered & !play_all & !shuffle_all & !first & has_detail",
-        "x": 16,
-        "y": 8,
-        "size": 18,
-        "icon": "folder",
-        "color": "muted"
-      },
-      {
         "type": "text",
         "if": "numbered",
         "x": 6,
@@ -435,22 +399,10 @@
       },
       {
         "type": "text",
-        "if": "!row_art & !numbered & !play_all & !shuffle_all & !screen_folders",
+        "if": "!row_art & !numbered & !play_all & !shuffle_all",
         "x": 16,
         "y": 0,
         "w": 316,
-        "h": 35,
-        "text": "{label}",
-        "font": "body",
-        "color": "text",
-        "scroll": true
-      },
-      {
-        "type": "text",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all",
-        "x": 40,
-        "y": 0,
-        "w": 292,
         "h": 35,
         "text": "{label}",
         "font": "body",
@@ -617,33 +569,6 @@
         "radius": 4
       },
       {
-        "type": "icon",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all & first",
-        "x": 16,
-        "y": 8,
-        "size": 18,
-        "icon": "drive",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all & last & !first & !has_detail",
-        "x": 16,
-        "y": 8,
-        "size": 18,
-        "icon": "sd",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all & !first & !last | screen_folders & !row_art & !numbered & !play_all & !shuffle_all & !first & has_detail",
-        "x": 16,
-        "y": 8,
-        "size": 18,
-        "icon": "folder",
-        "color": "text"
-      },
-      {
         "type": "text",
         "if": "numbered",
         "x": 6,
@@ -699,22 +624,10 @@
       },
       {
         "type": "text",
-        "if": "!row_art & !numbered & !play_all & !shuffle_all & !screen_folders",
+        "if": "!row_art & !numbered & !play_all & !shuffle_all",
         "x": 16,
         "y": 0,
         "w": 316,
-        "h": 35,
-        "text": "{label}",
-        "font": "body",
-        "color": "text",
-        "scroll": true
-      },
-      {
-        "type": "text",
-        "if": "screen_folders & !row_art & !numbered & !play_all & !shuffle_all",
-        "x": 40,
-        "y": 0,
-        "w": 292,
         "h": 35,
         "text": "{label}",
         "font": "body",

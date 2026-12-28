@@ -68,7 +68,7 @@ Changes in each version:
 ### 1.3
 
 - Equalizer screen: the skin top bar, 36 px rows, rounded blue highlight and Breeze check boxes. The live EQ curve card stays.
-- The folder icon in the top bar is white.
+- The Folders page and its folder lists have no icons in the rows, so every row is plain text like the other lists. The top bar title has no folder icon either.
 - Album and Search lists now have the Dolphin `Name` / `Details` header and the bottom position bar.
 - Display screen: the brightness control is a Breeze card with a slider, and the other rows use the same rows, check boxes and status line as the rest of the skin. Battery Saver uses the same rows.
 - Menu and dialog cards have a soft shadow, and a 1 px window frame goes around the screen.
