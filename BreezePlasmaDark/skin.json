@@ -2000,16 +2000,6 @@
         "color": "window"
       },
       {
-        "type": "text",
-        "x": 16,
-        "y": 40,
-        "w": 200,
-        "h": 18,
-        "text": "Places",
-        "font": "small",
-        "color": "text"
-      },
-      {
         "type": "image",
         "if": "has_track & playing",
         "x": 0,
@@ -2026,7 +2016,7 @@
         "y": 0,
         "w": 234,
         "h": 36,
-        "text": "Home",
+        "text": "Places",
         "font": "label",
         "color": "text",
         "scroll": true
@@ -2034,7 +2024,7 @@
       {
         "type": "list",
         "x": 0,
-        "y": 60,
+        "y": 40,
         "w": 252,
         "rows": 8,
         "row_height": 36,
