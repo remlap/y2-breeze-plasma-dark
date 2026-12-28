@@ -22,6 +22,10 @@ All screenshots show the current skin.
 | --- | --- |
 | ![Cover Flow](screenshots/05-cover-flow.png) | ![Songs](screenshots/06-songs.png) |
 
+| Scrub | Menu |
+| --- | --- |
+| ![Scrub](screenshots/07-scrub.png) | ![Menu](screenshots/08-menu.png) |
+
 ## About
 
 This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme:
@@ -39,11 +43,41 @@ Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genre
 
 ## Install
 
+The current version is **1.2**.
+
 1. Download `BreezePlasmaDark.zip` from the [latest release](https://github.com/remlap/y2-breeze-plasma-dark/releases/latest) and unpack it.
 2. Copy the whole `BreezePlasmaDark` folder into the `Skins` folder on Internal Storage or on the SD card.
 3. On the player, open **Settings → Display & Skin → Skin** and pick **Breeze Plasma Dark**.
 
 After you change any file inside the skin, copy the folder again and pick the skin again. Reborn reads the files when the skin is selected.
+
+## Changelog
+
+All releases are on the [releases page](https://github.com/remlap/y2-breeze-plasma-dark/releases).
+
+### 1.2
+
+- One set of colours, lines, corners, fonts and padding across the screens.
+- The focus highlight on list menus is rounded. Check boxes sit clear of the highlight edge.
+- Focused rows use dark text on the blue highlight so the text stays readable.
+- In lists, the highlight stops 6 px before the scrollbar.
+- The favourite heart is solid. The heart and the sleep timer show on Now Playing.
+- Now Playing: the year sits under the album, the output icons sit at the 20 px left margin, the output row lines up with the time row, and the playback status lines up with the remaining time.
+- The option icons sit without gaps. The Normalise icon, row detail and keyboard title are fixed.
+- The battery icon size and icon spacing in the top bar match.
+- The artist page uses Reborn's own layout.
+- The toast is narrower. Volume and toast placement and the progress bar alignment are fixed.
+- The scrub screen hides the duplicate title.
+- The Display screen shows the brightness slider card.
+
+### 1.1
+
+- All icons are white, including list notes, check marks, chevrons and the output icons on Now Playing.
+- Info and warning icons are white instead of blue or red.
+
+### 1.0
+
+- First release of the skin.
 
 ## Files
 
