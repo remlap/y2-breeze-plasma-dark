@@ -362,7 +362,7 @@
         "y": 7,
         "size": 20,
         "icon": "play",
-        "color": "text"
+        "color": "accent"
       },
       {
         "type": "icon",
@@ -371,7 +371,7 @@
         "y": 7,
         "size": 20,
         "icon": "shuffle",
-        "color": "text"
+        "color": "accent"
       },
       {
         "type": "text",
@@ -809,7 +809,7 @@
         "y": 8,
         "size": 20,
         "icon": "play",
-        "color": "text"
+        "color": "accent"
       },
       {
         "type": "icon",
@@ -818,7 +818,7 @@
         "y": 8,
         "size": 20,
         "icon": "shuffle",
-        "color": "text"
+        "color": "accent"
       },
       {
         "type": "text",
@@ -1900,7 +1900,7 @@
         "w": 440,
         "h": 4,
         "value": "brightness",
-        "track": "line",
+        "track": "track",
         "fill": "accent",
         "radius": 2,
         "knob": "text",
