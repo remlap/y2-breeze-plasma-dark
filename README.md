@@ -30,24 +30,28 @@ All screenshots show the current skin.
 | --- | --- |
 | ![Folders](screenshots/09-folders.png) | ![Folder](screenshots/10-folder.png) |
 
+| Equalizer | Display |
+| --- | --- |
+| ![Equalizer](screenshots/11-equalizer.png) | ![Display](screenshots/12-display.png) |
+
 ## About
 
 This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme:
 
-- **Colours:** exact Breeze Dark greys: `#1B1E20` for the view, `#232629` for the window and panes, and `#31363B` for buttons and headers, with `#FCFCFC` text and the Breeze blue `#3DAEE9` for selection, bars and active state. Main text and titles use `text`, subtitles and hints use `muted`, and `dim` is kept for inactive controls such as a switch that is off. Focused rows use a rounded blue highlight with dark text. The Home Places pane uses a darker blue `#235A7A` with white text, like Dolphin.
+- **Colours:** exact Breeze Dark greys: `#1B1E20` for the view, `#232629` for the window and panes, and `#31363B` for buttons and headers, with `#FCFCFC` text and the Breeze blue `#3DAEE9` for selection, bars and active state. Main text and titles use `text`, subtitles and hints use `muted`, and `dim` is kept for inactive controls such as a switch that is off. One blue everywhere: highlights, menus, dialogs, bars, switches and check boxes all use the KDE Breeze blue `#3DAEE9`. Selected rows use white text on that blue.
 - **Fonts:** Noto Sans Regular and SemiBold at five sizes: small (13), body (15), label (17), title (19) and head (22) px.
 - **Lines and corners:** 1 px `line` for separators inside lists and cards, `border` only for outlines around cards and panels. Corner radius is 4 for small items (row art, check boxes), 6 for highlights and buttons, 8 for cover art and switch tracks, and 10 for cards, sheets and dialogs.
 - **Layout:** a Dolphin-style top bar with a rounded location bar, a `Places` Home pane with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music and folder lists look like Dolphin's Details view: a `Name` / `Details` header, 35 px rows, and a bottom position bar. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow).
-- **Highlight rule:** the selected row in lists, on the Home Places pane and in slide-up menus is an inset rounded blue block with radius 6. The Places row uses the darker blue with white text. In lists it stops before the scrollbar, or 6 px before the right edge when no scrollbar shows.
+- **Highlight rule:** the selected row in lists, pages, on the Home Places pane, in slide-up menus and in dialogs is an inset rounded KDE Breeze blue block (`#3DAEE9`) with white text and radius 6. In lists it stops before the scrollbar, or 6 px before the right edge when no scrollbar shows.
 - **Icons:** white Breeze icons, tinted by the skin so they take the right colour on every screen.
 
 ## Screens covered
 
-Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genres, folders), Album, Cover Flow, track scrub, Settings and its parts, menus, dialogs, toasts, volume overlay and the on-screen keyboard.
+Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genres, folders), Album, Search, Cover Flow, track scrub, Settings and its parts (including Display and Battery Saver), Equalizer, menus, dialogs, toasts, volume overlay and the on-screen keyboard. The Artist page keeps Reborn's own simple layout.
 
 ## Install
 
-The current version is **1.2**.
+The current version is **1.3**.
 
 There are no release downloads. Get the skin from the repo:
 
@@ -60,6 +64,18 @@ After you change any file inside the skin, copy the folder again and pick the sk
 ## Changelog
 
 Changes in each version:
+
+### 1.3
+
+- Equalizer screen: the skin top bar, 36 px rows, rounded blue highlight and Breeze check boxes. The live EQ curve card stays.
+- The folder icon in the top bar is white.
+- Album and Search lists now have the Dolphin `Name` / `Details` header and the bottom position bar.
+- Display screen: the brightness control is a Breeze card with a slider, and the other rows use the same rows, check boxes and status line as the rest of the skin. Battery Saver uses the same rows.
+- Menu and dialog cards have a soft shadow, and a 1 px window frame goes around the screen.
+- New Breeze-style missing-cover picture.
+- Equalizer and Display screenshots added.
+- The Artist page is left as Reborn's own simple layout.
+- One blue everywhere: highlights, menus, pages, dialogs, bars, switches and check boxes all use the KDE Breeze blue `#3DAEE9`, with white text on highlighted rows. No second blue.
 
 ### 1.2
 
