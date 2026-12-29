@@ -43,7 +43,7 @@ This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme
 - **Lines and corners:** 1 px `line` for separators inside lists and cards, `border` only for outlines around cards, cover art and panels. Corner radius is 4 for row art, cover art, highlights, buttons and check boxes, 8 for switch tracks and sheets, and 10 for dialogs.
 - **Layout:** a 32 px Dolphin-style top bar with a plain semibold header title, a small Places heading and list on the Home page with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music, folder, Radio, Audiobooks and Book lists look like Dolphin's Details view: a `Name` / `Details` header, 36 px rows, a 3 px grey scrollbar and a 16 px bottom position bar. The Now Playing and Home progress bars have a small white round knob. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow). Subtitles, times, counts and row details use `muted` grey.
 - **Highlight rule:** the selected row in lists, pages, on the Home pane, in slide-up menus and in dialogs is an inset rounded KDE Breeze blue block (`#3DAEE9`) with white text, a 4 px inset and radius 4. In lists it stops before the scrollbar, or 4 px before the right edge when no scrollbar shows.
-- **Focus:** switches and check boxes keep their normal blue or grey look when a row is focused and gain a thin white outline ring around them.
+- **Focus:** check boxes and off switches keep their normal grey look when a row is focused and gain a thin white outline ring around them. An on switch on a focused row swaps colours: a white track with a blue knob, so it stands out from the blue highlight.
 - **Icons:** Breeze symbolic icons, tinted by the skin so they take the right colour on every screen. A missing cover shows the Breeze album-cover icon on a dark tile with a 4 px corner and a thin border. Menus and dialogs use one soft shadow layer.
 
 ## Screens covered
@@ -83,7 +83,7 @@ Changes in each version:
 - The missing-cover picture is a Breeze album-cover icon on a dark tile with a thin border.
 - The main menu top bar says Home, with a small Places heading above the list like Dolphin.
 - List headers show only Name and Details, with no sort arrow, because the lists cannot be sorted.
-- A focused row with a switch that is on (for example Wheel Click under Buttons & Wheel, or the Home Menu rows) keeps the blue highlight and shows the switch, instead of turning white.
+- A focused row with a switch that is on (for example Wheel Click under Buttons & Wheel, or the Home Menu rows) keeps the blue highlight and shows a white switch track with a blue knob, instead of turning white or blending into the blue.
 
 ### 1.2
 

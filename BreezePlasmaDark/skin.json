@@ -687,7 +687,7 @@
         "w": 30,
         "h": 16,
         "radius": 8,
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "rect",
@@ -697,7 +697,7 @@
         "w": 10,
         "h": 10,
         "radius": 5,
-        "color": "text"
+        "color": "accent"
       },
       {
         "type": "rect",
@@ -731,7 +731,7 @@
       },
       {
         "type": "rect",
-        "if": "toggle",
+        "if": "toggle & !on",
         "x": 435,
         "y": 7,
         "w": 36,
@@ -1164,7 +1164,7 @@
         "w": 30,
         "h": 16,
         "radius": 8,
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "rect",
@@ -1174,7 +1174,7 @@
         "w": 10,
         "h": 10,
         "radius": 5,
-        "color": "text"
+        "color": "accent"
       },
       {
         "type": "rect",
@@ -1208,7 +1208,7 @@
       },
       {
         "type": "rect",
-        "if": "toggle",
+        "if": "toggle & !on",
         "x": 435,
         "y": 7,
         "w": 36,
@@ -1452,7 +1452,7 @@
         "w": 30,
         "h": 16,
         "radius": 8,
-        "color": "accent"
+        "color": "text"
       },
       {
         "type": "rect",
@@ -1461,8 +1461,8 @@
         "y": 13,
         "w": 10,
         "h": 10,
-        "radius": 4,
-        "color": "text"
+        "radius": 5,
+        "color": "accent"
       },
       {
         "type": "rect",
@@ -1496,7 +1496,7 @@
       },
       {
         "type": "rect",
-        "if": "toggle",
+        "if": "toggle & !on",
         "x": 363,
         "y": 7,
         "w": 36,
