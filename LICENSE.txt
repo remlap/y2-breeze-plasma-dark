@@ -7,8 +7,8 @@ Colours
 -------
 Based on the KDE Breeze Dark colour scheme from the KDE Breeze project
 (https://invent.kde.org/plasma/breeze).
-  Window background: #202326
-  View background:   #141618
+  Window background: #232629
+  View background:   #1B1E20
   Text:              #FCFCFC
   Inactive text:     #A1A9B1
   Highlight:         #3DAEE9
