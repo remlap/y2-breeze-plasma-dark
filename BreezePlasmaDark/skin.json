@@ -2334,9 +2334,19 @@
         "scroll": true
       },
       {
+        "type": "text",
+        "x": 16,
+        "y": 40,
+        "w": 200,
+        "h": 18,
+        "text": "Places",
+        "font": "small",
+        "color": "text"
+      },
+      {
         "type": "list",
         "x": 0,
-        "y": 36,
+        "y": 60,
         "w": 252,
         "rows": 8,
         "row_height": 36,
