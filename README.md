@@ -82,6 +82,7 @@ Changes in each version:
 - Now Playing's and Home's progress bars have a white round knob.
 - The missing-cover picture is a Breeze album-cover icon on a dark tile with a thin border.
 - The main menu top bar says Home, with a small Places heading above the list like Dolphin.
+- List headers show only Name and Details, with no sort arrow, because the lists cannot be sorted.
 
 ### 1.2
 
