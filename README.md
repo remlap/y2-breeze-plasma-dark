@@ -39,11 +39,12 @@ All screenshots show the current skin.
 This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme:
 
 - **Colours:** exact Breeze Dark greys: `#1B1E20` for the view, `#232629` for the window and panes, and `#31363B` for buttons and headers, with `#FCFCFC` text and the Breeze blue `#3DAEE9` for selection, bars and active state. Main text and titles use `text`, subtitles and hints use `muted`, and `dim` is kept for inactive controls such as a switch that is off. One blue everywhere: highlights, menus, dialogs, bars, switches and check boxes all use the KDE Breeze blue `#3DAEE9`. Selected rows use white text on that blue.
-- **Fonts:** Noto Sans Regular and SemiBold at five sizes: small (13), body (15), label (17), title (19) and head (22) px.
-- **Lines and corners:** 1 px `line` for separators inside lists and cards, `border` only for outlines around cards and panels. Corner radius is 4 for small items (row art, check boxes), 6 for highlights and buttons, 8 for cover art and switch tracks, and 10 for cards, sheets and dialogs.
-- **Layout:** a Dolphin-style top bar with a plain header title, a Places list on the Home page with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music and folder lists look like Dolphin's Details view: a `Name` / `Details` header, 35 px rows, and a bottom position bar. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow).
-- **Highlight rule:** the selected row in lists, pages, on the Home Places pane, in slide-up menus and in dialogs is an inset rounded KDE Breeze blue block (`#3DAEE9`) with white text and radius 6. In lists it stops before the scrollbar, or 6 px before the right edge when no scrollbar shows.
-- **Icons:** white Breeze icons, tinted by the skin so they take the right colour on every screen.
+- **Fonts:** Noto Sans Regular and SemiBold at five sizes: small (13), body (15), label (16, semibold), title (19) and head (22) px.
+- **Lines and corners:** 1 px `line` for separators inside lists and cards, `border` only for outlines around cards, cover art and panels. Corner radius is 4 for row art, cover art, highlights, buttons and check boxes, 8 for switch tracks and sheets, and 10 for dialogs.
+- **Layout:** a 32 px Dolphin-style top bar with a plain semibold header title, a Places list on the Home page with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music and folder lists look like Dolphin's Details view: a `Name` / `Details` header, 36 px rows, a 3 px grey scrollbar and a 16 px bottom position bar. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow). Subtitles, times, counts and row details use `muted` grey.
+- **Highlight rule:** the selected row in lists, pages, on the Home Places pane, in slide-up menus and in dialogs is an inset rounded KDE Breeze blue block (`#3DAEE9`) with white text, a 4 px inset and radius 4. In lists it stops before the scrollbar, or 4 px before the right edge when no scrollbar shows.
+- **Focus:** switches and check boxes keep their normal blue or grey look when a row is focused and gain a thin white outline ring around them.
+- **Icons:** Breeze symbolic icons, tinted by the skin so they take the right colour on every screen. Menus and dialogs use one soft shadow layer.
 
 ## Screens covered
 
@@ -76,6 +77,7 @@ Changes in each version:
 - Equalizer and Display screenshots added.
 - The Artist page is left as Reborn's own simple layout.
 - One blue everywhere: highlights, menus, pages, dialogs, bars, switches and check boxes all use the KDE Breeze blue `#3DAEE9`, with white text on highlighted rows. No second blue.
+- Breeze style pass: Breeze symbolic icons, muted secondary text, a calmer 32 px top bar with a semibold title, white focus rings around switches and check boxes, 4 px inset highlights with radius 4, 36 px rows, a thinner grey scrollbar, 4 px cover corners with a thin border, and one soft shadow layer on menus and dialogs.
 
 ### 1.2
 
