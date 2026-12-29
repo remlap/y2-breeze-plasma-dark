@@ -83,6 +83,7 @@ Changes in each version:
 - The missing-cover picture is a Breeze album-cover icon on a dark tile with a thin border.
 - The main menu top bar says Home, with a small Places heading above the list like Dolphin.
 - List headers show only Name and Details, with no sort arrow, because the lists cannot be sorted.
+- A focused row with a switch that is on (for example Wheel Click under Buttons & Wheel, or the Home Menu rows) keeps the blue highlight and shows the switch, instead of turning white.
 
 ### 1.2
 

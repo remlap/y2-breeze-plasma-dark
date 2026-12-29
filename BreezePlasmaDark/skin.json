@@ -692,11 +692,11 @@
       {
         "type": "rect",
         "if": "toggle & on",
-        "x": 4,
+        "x": 455,
         "y": 13,
-        "w": 472,
-        "h": 32,
-        "radius": 4,
+        "w": 10,
+        "h": 10,
+        "radius": 5,
         "color": "text"
       },
       {
@@ -1169,11 +1169,11 @@
       {
         "type": "rect",
         "if": "toggle & on",
-        "x": 4,
+        "x": 455,
         "y": 13,
-        "w": 472,
-        "h": 32,
-        "radius": 4,
+        "w": 10,
+        "h": 10,
+        "radius": 5,
         "color": "text"
       },
       {
