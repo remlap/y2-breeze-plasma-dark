@@ -119,8 +119,10 @@ Changes in each version:
 BreezePlasmaDark/
   skin.json          the whole skin: palette, fonts, images, parts, icons, screens
   images/            white PNG icons and pictures (Breeze style)
+  images/COPYING-ICONS.txt   KDE notice and LGPL v3 text for the Breeze icons
   fonts/             Noto Sans Regular and SemiBold, with the OFL licence
   LICENSE.txt        licence and credits
+LICENSE.txt          licence and credits (copy of the skin licence)
 ```
 
 ## Notes
@@ -138,6 +140,6 @@ BreezePlasmaDark/
 ## Credits and licence
 
 - **Breeze Dark colours** come from the KDE Breeze project: <https://invent.kde.org/plasma/breeze>.
-- **Icons** are rasterised from the KDE Breeze icon theme and recoloured white: <https://invent.kde.org/frameworks/breeze-icons>. Breeze icons are licensed under the GNU LGPL v2.1 or later; see `BreezePlasmaDark/images/COPYING.LIB`.
+- **Icons** are rasterised from the KDE Breeze icon theme and recoloured white: <https://invent.kde.org/frameworks/breeze-icons>. Breeze icons are licensed under the GNU LGPL v3 or later; see `BreezePlasmaDark/images/COPYING-ICONS.txt`.
 - **Fonts:** Noto Sans, licensed under the SIL Open Font License 1.1; see `BreezePlasmaDark/fonts/OFL.txt`.
-- The skin files themselves are released under CC0 1.0. See `BreezePlasmaDark/LICENSE.txt`.
+- The skin files themselves are released under CC0 1.0. See `LICENSE.txt` or `BreezePlasmaDark/LICENSE.txt`.
