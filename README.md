@@ -73,6 +73,9 @@ Changes in each version:
 - Album and Search lists now have the Dolphin `Name` / `Details` header and the bottom position bar.
 - Display screen: the brightness control is a Breeze card with a slider, and the other rows use the same rows, check boxes and status line as the rest of the skin. Battery Saver uses the same rows.
 - Menu and dialog cards have a soft shadow. There is no frame line around the screen, so pages sit flat against the edge like Dolphin.
+- The warning icon is now a white warning triangle with an exclamation mark, so it reads clearly in error toasts and danger dialogs.
+- The USB status icon is now a white USB trident symbol, drawn in the same outline style as the other status icons.
+- The crossfade icon is now two lines that merge into one arrow, so it is clearly different from gapless (two arrows) and shuffle (crossing arrows).
 - New Breeze-style missing-cover picture.
 - Equalizer and Display screenshots added.
 - The Artist page is left as Reborn's own simple layout.
