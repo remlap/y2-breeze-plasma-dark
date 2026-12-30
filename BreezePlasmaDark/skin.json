@@ -1838,40 +1838,6 @@
         "scroll": true
       }
     ],
-    "frame": [
-      {
-        "type": "rect",
-        "x": 0,
-        "y": 0,
-        "w": 480,
-        "h": 1,
-        "color": "border"
-      },
-      {
-        "type": "rect",
-        "x": 0,
-        "y": 359,
-        "w": 480,
-        "h": 1,
-        "color": "border"
-      },
-      {
-        "type": "rect",
-        "x": 0,
-        "y": 0,
-        "w": 1,
-        "h": 360,
-        "color": "border"
-      },
-      {
-        "type": "rect",
-        "x": 479,
-        "y": 0,
-        "w": 1,
-        "h": 360,
-        "color": "border"
-      }
-    ],
     "display_row": [
       {
         "type": "rect",
@@ -2046,10 +2012,6 @@
         "type": "part",
         "name": "empty",
         "if": "empty"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "audiobooks": [
@@ -2159,10 +2121,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "book": [
@@ -2272,10 +2230,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "home": [
@@ -2477,10 +2431,6 @@
         "font": "small",
         "color": "muted",
         "scroll": true
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "now_playing": [
@@ -2818,10 +2768,6 @@
         "font": "body",
         "color": "muted",
         "align": "right"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "radio_categories": [
@@ -3005,10 +2951,6 @@
           "track": "clear",
           "thumb": "dim"
         }
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "radio_stations": [
@@ -3192,10 +3134,6 @@
           "track": "clear",
           "thumb": "dim"
         }
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "scrub": [
@@ -3316,10 +3254,6 @@
         "font": "small",
         "color": "muted",
         "align": "center"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "cover_flow": [
@@ -3409,10 +3343,6 @@
         "color": "muted",
         "align": "center",
         "scroll": true
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "page": [
@@ -3575,10 +3505,6 @@
         "color": "muted",
         "lines": 2,
         "line_height": 16
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "sheet": [
@@ -3697,10 +3623,6 @@
           "track": "clear",
           "thumb": "dim"
         }
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "dialog": [
@@ -3802,10 +3724,6 @@
             "name": "dialog_row_focused"
           }
         ]
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "toast": [
@@ -3826,10 +3744,6 @@
         "name": "toast",
         "if": "!screen_now_playing & !screen_home",
         "y": 300
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "volume": [
@@ -3850,10 +3764,6 @@
         "name": "volume",
         "if": "!screen_now_playing & !screen_home",
         "y": 288
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "keyboard": [
@@ -3897,10 +3807,6 @@
         "font": "label",
         "color": "text",
         "scroll": true
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "display": [
@@ -3954,10 +3860,6 @@
         "color": "muted",
         "lines": 2,
         "line_height": 16
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "artist": [
@@ -3976,10 +3878,6 @@
       {
         "type": "part",
         "name": "titlebar"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "folders": [
@@ -4089,10 +3987,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "artists": [
@@ -4202,10 +4096,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "albums": [
@@ -4315,10 +4205,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "songs": [
@@ -4428,10 +4314,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "genres": [
@@ -4541,10 +4423,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "playlists": [
@@ -4654,10 +4532,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "playlist": [
@@ -4767,10 +4641,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "queue": [
@@ -4880,10 +4750,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "radio": [
@@ -4993,10 +4859,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "music": [
@@ -5106,10 +4968,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "equalizer": [
@@ -5154,10 +5012,6 @@
           "track": "clear",
           "thumb": "dim"
         }
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "album": [
@@ -5267,10 +5121,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ],
     "search": [
@@ -5380,10 +5230,6 @@
         "text": "{position}",
         "font": "small",
         "color": "muted"
-      },
-      {
-        "type": "part",
-        "name": "frame"
       }
     ]
   }

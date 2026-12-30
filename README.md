@@ -72,10 +72,10 @@ Changes in each version:
 - The Folders page and its folder lists have no icons in the rows, so every row is plain text like the other lists. The top bar title has no folder icon either.
 - Album and Search lists now have the Dolphin `Name` / `Details` header and the bottom position bar.
 - Display screen: the brightness control is a Breeze card with a slider, and the other rows use the same rows, check boxes and status line as the rest of the skin. Battery Saver uses the same rows.
-- Menu and dialog cards have a soft shadow, and a 1 px window frame goes around the screen.
+- Menu and dialog cards have a soft shadow. There is no frame line around the screen, so pages sit flat against the edge like Dolphin.
 - New Breeze-style missing-cover picture.
 - Equalizer and Display screenshots added.
-- The Artist page is left as Reborn's own simple layout, with the thin edge line around the screen like every other page.
+- The Artist page is left as Reborn's own simple layout.
 - One blue everywhere: highlights, menus, pages, dialogs, bars, switches and check boxes all use the KDE Breeze blue `#3DAEE9`, with white text on highlighted rows. No second blue.
 - Breeze style pass: Breeze symbolic icons, muted secondary text, a calmer 32 px top bar with a semibold title, white focus rings around switches and check boxes, 4 px inset highlights with radius 4, 36 px rows, a thinner grey scrollbar, 4 px cover corners with a thin border, and one soft shadow layer on menus and dialogs.
 - Radio, Radio stations, Genres / Countries, Audiobooks and Book now use the Dolphin `Name` / `Details` header and bottom position bar.
