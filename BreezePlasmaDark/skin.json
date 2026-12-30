@@ -3976,6 +3976,10 @@
       {
         "type": "part",
         "name": "titlebar"
+      },
+      {
+        "type": "part",
+        "name": "frame"
       }
     ],
     "folders": [
