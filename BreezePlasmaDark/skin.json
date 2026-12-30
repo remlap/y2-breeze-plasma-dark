@@ -2,7 +2,7 @@
   "format": 1,
   "name": "Breeze Plasma Dark",
   "author": "remlap",
-  "version": "1.3",
+  "version": "1.4",
   "description": "KDE Plasma Breeze Dark with Breeze icons and Noto Sans.",
   "cover_shape": "rounded",
   "palette": {
@@ -24,7 +24,8 @@
     "surface": "#31363B",
     "border": "#454B52",
     "line": "#2E3236",
-    "clear": "#1B1E2000"
+    "clear": "#1B1E2000",
+    "rule": "#51565A"
   },
   "fonts": {
     "small": {
@@ -49,61 +50,7 @@
     }
   },
   "images": {
-    "back": "images/back.png",
-    "battery": "images/battery.png",
-    "bluetooth": "images/bluetooth.png",
-    "bolt": "images/bolt.png",
-    "check": "images/check.png",
-    "chevron": "images/chevron.png",
-    "crossfade": "images/crossfade.png",
-    "eq": "images/eq.png",
-    "folder": "images/folder.png",
-    "gapless": "images/gapless.png",
-    "headphones": "images/headphones.png",
-    "heart": "images/heart.png",
-    "info": "images/info.png",
-    "moon": "images/moon.png",
-    "normalise": "images/normalise.png",
-    "note": "images/note.png",
-    "pause": "images/pause.png",
-    "play": "images/play.png",
-    "repeat": "images/repeat.png",
-    "repeat_one": "images/repeat_one.png",
-    "shuffle": "images/shuffle.png",
-    "speaker": "images/speaker.png",
-    "usb": "images/usb.png",
-    "warning": "images/warning.png",
-    "wifi": "images/wifi.png",
-    "volume": "images/volume.png",
-    "tick": "images/tick.png",
-    "no_cover": "images/no_cover.png"
-  },
-  "icons": {
-    "back": "back",
-    "chevron": "chevron",
-    "check": "check",
-    "play": "play",
-    "pause": "pause",
-    "pause_large": "pause",
-    "shuffle": "shuffle",
-    "repeat": "repeat",
-    "repeat_one": "repeat_one",
-    "gapless": "gapless",
-    "eq": "eq",
-    "normalise": "normalise",
-    "moon": "moon",
-    "bluetooth": "bluetooth",
-    "wifi": "wifi",
-    "bolt": "bolt",
-    "folder": "folder",
-    "note": "note",
-    "speaker": "speaker",
-    "headphones": "headphones",
-    "usb": "usb",
-    "warning": "warning",
-    "info": "info",
-    "crossfade": "crossfade",
-    "heart": "heart"
+    "tick": "images/tick.png"
   },
   "parts": {
     "titlebar": [
@@ -259,12 +206,22 @@
         "color": "text"
       },
       {
-        "type": "image",
+        "type": "rect",
         "x": 400,
-        "y": 9,
-        "w": 24,
-        "h": 13,
-        "image": "battery"
+        "y": 10,
+        "w": 22,
+        "h": 12,
+        "radius": 3,
+        "color": "text",
+        "stroke": 1
+      },
+      {
+        "type": "rect",
+        "x": 423,
+        "y": 13,
+        "w": 2,
+        "h": 4,
+        "color": "text"
       },
       {
         "type": "bar",
@@ -292,6 +249,15 @@
       }
     ],
     "row": [
+      {
+        "type": "rect",
+        "x": 4,
+        "y": 2,
+        "w": 466,
+        "h": 32,
+        "color": "clear",
+        "radius": 4
+      },
       {
         "type": "rect",
         "if": "current",
@@ -410,6 +376,19 @@
         "w": 94,
         "h": 36,
         "text": "{detail}",
+        "font": "small",
+        "color": "muted",
+        "align": "right",
+        "scroll": true
+      },
+      {
+        "type": "text",
+        "if": "numbered & !has_detail & !play_all & !shuffle_all",
+        "x": 336,
+        "y": 0,
+        "w": 104,
+        "h": 36,
+        "text": "{row_duration}",
         "font": "small",
         "color": "muted",
         "align": "right",
@@ -1592,7 +1571,7 @@
         "if": "scrollbar",
         "x": 4,
         "y": 2,
-        "w": 238,
+        "w": 245,
         "h": 32,
         "radius": 4,
         "color": "accent"
@@ -1602,7 +1581,7 @@
         "if": "!scrollbar",
         "x": 4,
         "y": 2,
-        "w": 238,
+        "w": 245,
         "h": 32,
         "radius": 4,
         "color": "accent"
@@ -1640,13 +1619,12 @@
         "stroke": 1
       },
       {
-        "type": "image",
+        "type": "icon",
         "x": 86,
         "y": 13,
-        "w": 22,
-        "h": 22,
-        "image": "volume",
-        "tint": "text"
+        "size": 22,
+        "icon": "speaker",
+        "color": "text"
       },
       {
         "type": "bar",
@@ -1694,13 +1672,12 @@
         "stroke": 1
       },
       {
-        "type": "image",
+        "type": "icon",
         "x": 32,
         "y": 7,
-        "w": 18,
-        "h": 18,
-        "image": "volume",
-        "tint": "text"
+        "size": 18,
+        "icon": "speaker",
+        "color": "text"
       },
       {
         "type": "bar",
@@ -2241,7 +2218,7 @@
         "type": "rect",
         "x": 0,
         "y": 32,
-        "w": 252,
+        "w": 259,
         "h": 328,
         "color": "window"
       },
@@ -2281,7 +2258,7 @@
         "type": "list",
         "x": 0,
         "y": 60,
-        "w": 252,
+        "w": 259,
         "rows": 8,
         "row_height": 36,
         "source": "rows",
@@ -2298,7 +2275,7 @@
           }
         ],
         "scrollbar": {
-          "x": 247,
+          "x": 262,
           "w": 3,
           "track": "clear",
           "thumb": "dim"
@@ -2306,16 +2283,16 @@
       },
       {
         "type": "rect",
-        "x": 252,
+        "x": 267,
         "y": 32,
         "w": 1,
         "h": 328,
-        "color": "border"
+        "color": "rule"
       },
       {
         "type": "art",
         "if": "has_art",
-        "x": 296,
+        "x": 302,
         "y": 48,
         "size": 140,
         "source": "current",
@@ -2324,7 +2301,7 @@
       {
         "type": "rect",
         "if": "has_art",
-        "x": 296,
+        "x": 302,
         "y": 48,
         "w": 140,
         "h": 140,
@@ -2335,7 +2312,7 @@
       {
         "type": "icon",
         "if": "!has_art",
-        "x": 348,
+        "x": 354,
         "y": 100,
         "size": 36,
         "icon": "note",
@@ -2344,9 +2321,9 @@
       {
         "type": "bar",
         "if": "has_track",
-        "x": 266,
+        "x": 277,
         "y": 202,
-        "w": 200,
+        "w": 191,
         "h": 5,
         "value": "progress",
         "track": "track",
@@ -2358,7 +2335,7 @@
       {
         "type": "text",
         "if": "has_track",
-        "x": 266,
+        "x": 277,
         "y": 212,
         "w": 70,
         "h": 20,
@@ -2369,7 +2346,7 @@
       {
         "type": "icon",
         "if": "has_track & playing",
-        "x": 356,
+        "x": 362,
         "y": 213,
         "size": 20,
         "icon": "pause",
@@ -2378,7 +2355,7 @@
       {
         "type": "icon",
         "if": "has_track & !playing",
-        "x": 356,
+        "x": 362,
         "y": 213,
         "size": 20,
         "icon": "play",
@@ -2387,7 +2364,7 @@
       {
         "type": "text",
         "if": "has_track",
-        "x": 396,
+        "x": 398,
         "y": 212,
         "w": 70,
         "h": 20,
@@ -2399,9 +2376,9 @@
       {
         "type": "text",
         "if": "has_track",
-        "x": 266,
+        "x": 277,
         "y": 238,
-        "w": 200,
+        "w": 191,
         "h": 24,
         "text": "{title}",
         "font": "label",
@@ -2411,9 +2388,9 @@
       {
         "type": "text",
         "if": "has_track",
-        "x": 266,
+        "x": 277,
         "y": 264,
-        "w": 200,
+        "w": 191,
         "h": 22,
         "text": "{artist}",
         "font": "small",
@@ -2423,9 +2400,9 @@
       {
         "type": "text",
         "if": "has_track",
-        "x": 266,
+        "x": 277,
         "y": 290,
-        "w": 200,
+        "w": 191,
         "h": 22,
         "text": "{album}",
         "font": "small",

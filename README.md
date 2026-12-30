@@ -1,7 +1,7 @@
 # Breeze Plasma Dark — skin for Y2Reborn
 
 A KDE Breeze Plasma Dark skin for the **Y2Reborn** music player firmware.
-It uses the Breeze Dark palette, Noto Sans text and white Breeze icons.
+It uses the Breeze Dark palette, Noto Sans text and Reborn's own white icons.
 
 > **Warning: this skin is vibe coded.**
 > Most of it was written with an AI coding tool and has had light manual review. It was checked with the Reborn preview tool and tested on a real player, but not every page has been tested on the device. Expect possible bugs or rough edges, and check the skin on your player before you rely on it.
@@ -44,7 +44,7 @@ This skin makes Y2Reborn look like a KDE Plasma desktop in the Breeze Dark theme
 - **Layout:** a 32 px Dolphin-style top bar with a plain semibold header title, a small Places heading and list on the Home page with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music, folder, Radio, Audiobooks and Book lists look like Dolphin's Details view: a `Name` / `Details` header, 36 px rows, a 3 px grey scrollbar and a 16 px bottom position bar. The Now Playing and Home progress bars have a small white round knob. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow). Subtitles, times, counts and row details use `muted` grey.
 - **Highlight rule:** the selected row in lists, pages, on the Home pane, in slide-up menus and in dialogs is an inset rounded KDE Breeze blue block (`#3DAEE9`) with white text, a 4 px inset and radius 4. In lists it stops before the scrollbar, or 4 px before the right edge when no scrollbar shows.
 - **Focus:** check boxes and off switches keep their normal grey look when a row is focused and gain a thin white outline ring around them. An on switch on a focused row swaps colours: a white track with a blue knob, so it stands out from the blue highlight.
-- **Icons:** Breeze symbolic icons, tinted by the skin so they take the right colour on every screen. A missing cover shows the Breeze album-cover icon on a dark tile with a 4 px corner and a thin border. Menus and dialogs use one soft shadow layer.
+- **Icons:** Reborn's own icons, tinted by the skin so they take the right colour on every screen. A missing cover uses Reborn's own picture. Menus and dialogs use one soft shadow layer.
 
 ## Screens covered
 
@@ -52,19 +52,28 @@ Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genre
 
 ## Install
 
-The current version is **1.3**.
+The current version is **1.4**.
 
 There are no release downloads. Get the skin from the repo:
 
 1. Open the [repo page](https://github.com/remlap/y2-breeze-plasma-dark), click the green **Code** button, then **Download ZIP** and unpack it. Or run `git clone https://github.com/remlap/y2-breeze-plasma-dark.git`.
 2. Copy the whole `BreezePlasmaDark` folder from inside the repo into the `Skins` folder on Internal Storage or on the SD card.
-3. On the player, open **Settings → Display & Skin → Skin** and pick **Breeze Plasma Dark**.
+3. On the player, open **Settings → Skins** and pick **Breeze Plasma Dark**.
 
 After you change any file inside the skin, copy the folder again and pick the skin again. Reborn reads the files when the skin is selected.
 
 ## Changelog
 
 Changes in each version:
+
+### 1.4
+
+- Settings pages: the arrow, check box and switch on the right stay in one place on the highlighted row. Before, they moved 10 px left when a row was selected.
+- Home: the places panel is 259 px wide, the same as the settings panel, and the divider stands in the same place (x = 267). The cover, progress bar and text on the right use the same width as the settings details panel.
+- Icons now come from Reborn itself (Beta 10.4 has all of them: back, chevron, check, play/pause, shuffle, repeat, gapless, EQ, normalise, speaker, sleep, output, heart, info, warning and more; the battery is drawn with a rounded outline and a level bar like Reborn's own), so they match the settings pages. The USB status icon uses Reborn's stock icon too. Every custom icon picture is removed.
+- Album pages show each song's length on the right, next to its track number.
+- Checked with the Reborn Beta 10.4 preview: the new pages (For You, Podcasts, Videos, Skins and the skin store, Apps, Storage Usage) use the existing list and page layouts, and Reborn's own pages use the skin colours.
+- Needs Reborn Beta 9.3.65 or later.
 
 ### 1.3
 
@@ -83,7 +92,7 @@ Changes in each version:
 - Breeze style pass: Breeze symbolic icons, muted secondary text, a calmer 32 px top bar with a semibold title, white focus rings around switches and check boxes, 4 px inset highlights with radius 4, 36 px rows, a thinner grey scrollbar, 4 px cover corners with a thin border, and one soft shadow layer on menus and dialogs.
 - Radio, Radio stations, Genres / Countries, Audiobooks and Book now use the Dolphin `Name` / `Details` header and bottom position bar.
 - Now Playing's and Home's progress bars have a white round knob.
-- The missing-cover picture is a Breeze album-cover icon on a dark tile with a thin border.
+- The missing-cover picture is a Breeze album-cover icon on a dark tile with a thin border. (Removed in 1.4: Reborn's own missing-cover picture is used now.)
 - The main menu top bar says Home, with a small Places heading above the list like Dolphin.
 - List headers show only Name and Details, with no sort arrow, because the lists cannot be sorted.
 - A focused row with a switch that is on (for example Wheel Click under Buttons & Wheel, or the Home Menu rows) keeps the blue highlight and shows a white switch track with a blue knob, instead of turning white or blending into the blue.
@@ -120,9 +129,8 @@ Changes in each version:
 
 ```
 BreezePlasmaDark/
-  skin.json          the whole skin: palette, fonts, images, parts, icons, screens
-  images/            white PNG icons and pictures (Breeze style)
-  images/COPYING-ICONS.txt   KDE notice and LGPL v3 text for the Breeze icons
+  skin.json          the whole skin: palette, fonts, images, parts, screens
+  images/tick.png    an invisible picture used so the time on Home redraws every second
   fonts/             Noto Sans Regular and SemiBold, with the OFL licence
   LICENSE.txt        licence and credits
 LICENSE.txt          licence and credits (copy of the skin licence)
@@ -131,7 +139,7 @@ LICENSE.txt          licence and credits (copy of the skin licence)
 ## Notes
 
 - The screenshots were rendered with the Reborn preview tool, not taken on a player. Cover art in them is placeholder art from the tool. The year on Now Playing and Cover Flow and the charging state on Settings come from preview fixture data added for the screenshots.
-- The battery icon is drawn as a picture plus a bar; the fill bar shows the real battery level on the player.
+- The battery icon is drawn like Reborn's own: a rounded outline, a nub and a bar that shows the real battery level (red when low). The volume popup uses Reborn's speaker icon.
 - `images/tick.png` is an invisible two-frame picture used on Home so the remaining-time text redraws every second, because Reborn only redraws other screens on state changes.
 - Tested on a real player, but not every page. Please report if a screen looks wrong on your player.
 
@@ -143,6 +151,6 @@ LICENSE.txt          licence and credits (copy of the skin licence)
 ## Credits and licence
 
 - **Breeze Dark colours** come from the KDE Breeze project: <https://invent.kde.org/plasma/breeze>.
-- **Icons** are rasterised from the KDE Breeze icon theme and recoloured white: <https://invent.kde.org/frameworks/breeze-icons>. Breeze icons are licensed under the GNU LGPL v3 or later; see `BreezePlasmaDark/images/COPYING-ICONS.txt`.
+- **Icons and pictures** all come from Reborn itself. The skin ships no Breeze images.
 - **Fonts:** Noto Sans, licensed under the SIL Open Font License 1.1; see `BreezePlasmaDark/fonts/OFL.txt`.
 - The skin files themselves are released under CC0 1.0. See `LICENSE.txt` or `BreezePlasmaDark/LICENSE.txt`.
