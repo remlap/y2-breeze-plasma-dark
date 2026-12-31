@@ -69,7 +69,7 @@ Changes in each version:
 ### 1.4
 
 - Settings pages: the arrow, check box and switch on the right stay in one place on the highlighted row. Before, they moved 10 px left when a row was selected.
-- Home: the places panel is 259 px wide, the same as the settings panel, and the divider stands in the same place (x = 267). The cover, progress bar and text on the right use the same width as the settings details panel.
+- Home and Settings share one split: both have the dark window-coloured left pane 0 to 259 px, the highlight stops at 249, the scrollbar sits at x 262, the divider line at x 267 in the `rule` colour, running from y 39 to 351 (the same top and bottom as the Settings line), the pane runs from y 35 to 359, and the right side (cover, progress bar and text on Home; details on Settings) uses x 277 to 468. Settings pages get the pane colour from a `screen_settings | screen_wifi | ...` rectangle at the top of `parts.row` and `parts.row_focused`.
 - Icons now come from Reborn itself (Beta 10.4 has all of them: back, chevron, check, play/pause, shuffle, repeat, gapless, EQ, normalise, speaker, sleep, output, heart, info, warning and more; the battery is drawn with a rounded outline and a level bar like Reborn's own), so they match the settings pages. The USB status icon uses Reborn's stock icon too. Every custom icon picture is removed.
 - Album pages show each song's length on the right, next to its track number.
 - Checked with the Reborn Beta 10.4 preview: the new pages (For You, Podcasts, Videos, Skins and the skin store, Apps, Storage Usage) use the existing list and page layouts, and Reborn's own pages use the skin colours.

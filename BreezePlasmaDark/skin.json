@@ -251,6 +251,15 @@
     "row": [
       {
         "type": "rect",
+        "if": "screen_settings | screen_sound | screen_playback | screen_output | screen_display | screen_battery | screen_customize | screen_library | screen_maintenance | screen_about | screen_bluetooth | screen_updates | screen_crossfade | screen_screen_off | screen_headphone_level | screen_dac_filter | screen_balance | screen_equalizer | screen_wifi | screen_time_zone | screen_date_time | screen_home_menu | screen_error_reports",
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 360,
+        "color": "window"
+      },
+      {
+        "type": "rect",
         "x": 4,
         "y": 2,
         "w": 466,
@@ -485,6 +494,15 @@
       }
     ],
     "row_focused": [
+      {
+        "type": "rect",
+        "if": "screen_settings | screen_sound | screen_playback | screen_output | screen_display | screen_battery | screen_customize | screen_library | screen_maintenance | screen_about | screen_bluetooth | screen_updates | screen_crossfade | screen_screen_off | screen_headphone_level | screen_dac_filter | screen_balance | screen_equalizer | screen_wifi | screen_time_zone | screen_date_time | screen_home_menu | screen_error_reports",
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 360,
+        "color": "window"
+      },
       {
         "type": "rect",
         "if": "scrollbar",
@@ -2217,9 +2235,9 @@
       {
         "type": "rect",
         "x": 0,
-        "y": 32,
+        "y": 35,
         "w": 259,
-        "h": 328,
+        "h": 325,
         "color": "window"
       },
       {
@@ -2284,9 +2302,9 @@
       {
         "type": "rect",
         "x": 267,
-        "y": 32,
+        "y": 39,
         "w": 1,
-        "h": 328,
+        "h": 313,
         "color": "rule"
       },
       {
