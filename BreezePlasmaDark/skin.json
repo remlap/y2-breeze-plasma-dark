@@ -60,22 +60,14 @@
         "y": 0,
         "w": 480,
         "h": 32,
-        "color": "window"
-      },
-      {
-        "type": "rect",
-        "x": 0,
-        "y": 31,
-        "w": 480,
-        "h": 1,
-        "color": "line"
+        "color": "bg"
       },
       {
         "type": "icon",
         "if": "back",
-        "x": 16,
+        "x": 11,
         "y": 7,
-        "size": 18,
+        "size": 22,
         "icon": "back",
         "color": "text"
       },
@@ -83,11 +75,11 @@
         "type": "text",
         "if": "back",
         "x": 44,
-        "y": 0,
+        "y": 3,
         "w": 300,
         "h": 32,
         "text": "{screen}",
-        "font": "label",
+        "font": "body",
         "color": "text",
         "scroll": true
       },
@@ -95,157 +87,557 @@
         "type": "text",
         "if": "!back",
         "x": 16,
-        "y": 0,
+        "y": 3,
         "w": 180,
         "h": 32,
         "text": "{screen}",
-        "font": "label",
+        "font": "body",
         "color": "text",
         "scroll": true
       },
       {
+        "type": "rect",
+        "x": 440,
+        "y": 11,
+        "w": 25,
+        "h": 13,
+        "radius": 3,
+        "color": "muted",
+        "stroke": 1
+      },
+      {
+        "type": "rect",
+        "x": 466,
+        "y": 15,
+        "w": 2,
+        "h": 4,
+        "color": "muted"
+      },
+      {
+        "type": "bar",
+        "if": "!battery_low",
+        "x": 442,
+        "y": 13,
+        "w": 21,
+        "h": 9,
+        "value": "battery",
+        "track": "clear",
+        "fill": "text"
+      },
+      {
+        "type": "bar",
+        "if": "battery_low",
+        "x": 442,
+        "y": 13,
+        "w": 21,
+        "h": 9,
+        "value": "battery",
+        "track": "clear",
+        "fill": "danger"
+      },
+      {
         "type": "text",
-        "if": "has_clock",
-        "x": 390,
-        "y": 0,
+        "x": 400,
+        "y": 2,
+        "w": 32,
+        "h": 32,
+        "text": "{battery}",
+        "font": "small",
+        "color": "text",
+        "align": "right",
+        "if": "!battery_low"
+      },
+      {
+        "type": "text",
+        "x": 400,
+        "y": 2,
+        "w": 32,
+        "h": 32,
+        "text": "{battery}",
+        "font": "small",
+        "color": "danger",
+        "align": "right",
+        "if": "battery_low"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & !usb & !bluetooth_connected & !wifi_connected",
+        "x": 327,
+        "y": 2,
         "w": 80,
         "h": 32,
         "text": "{clock}",
-        "font": "small",
+        "font": "body",
         "color": "text",
         "align": "right"
       },
       {
         "type": "icon",
-        "if": "charging",
-        "x": 374,
-        "y": 8,
+        "if": "!charging & !usb & !bluetooth_connected & wifi_connected",
+        "x": 389,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & !usb & !bluetooth_connected & wifi_connected",
+        "x": 303,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & !usb & bluetooth_connected & !wifi_connected",
+        "x": 389,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & !usb & bluetooth_connected & !wifi_connected",
+        "x": 303,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & !usb & bluetooth_connected & wifi_connected",
+        "x": 389,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & !usb & bluetooth_connected & wifi_connected",
+        "x": 365,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & !usb & bluetooth_connected & wifi_connected",
+        "x": 279,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & !bluetooth_connected & !wifi_connected",
+        "x": 391,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & usb & !bluetooth_connected & !wifi_connected",
+        "x": 303,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & !bluetooth_connected & wifi_connected",
+        "x": 391,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & !bluetooth_connected & wifi_connected",
+        "x": 365,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & usb & !bluetooth_connected & wifi_connected",
+        "x": 279,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & bluetooth_connected & !wifi_connected",
+        "x": 391,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & bluetooth_connected & !wifi_connected",
+        "x": 365,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & usb & bluetooth_connected & !wifi_connected",
+        "x": 279,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & bluetooth_connected & wifi_connected",
+        "x": 391,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & bluetooth_connected & wifi_connected",
+        "x": 365,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "!charging & usb & bluetooth_connected & wifi_connected",
+        "x": 341,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & !charging & usb & bluetooth_connected & wifi_connected",
+        "x": 255,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "charging & !usb & !bluetooth_connected & !wifi_connected",
+        "x": 396,
+        "y": 10,
         "size": 16,
         "icon": "bolt",
-        "color": "text"
+        "color": "success"
       },
       {
-        "type": "icon",
-        "if": "usb & charging",
-        "x": 354,
-        "y": 8,
-        "size": 16,
-        "icon": "usb",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "usb & !charging",
-        "x": 374,
-        "y": 8,
-        "size": 16,
-        "icon": "usb",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "bluetooth_connected & charging & usb",
-        "x": 334,
-        "y": 8,
-        "size": 16,
-        "icon": "bluetooth",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "bluetooth_connected & charging & !usb | bluetooth_connected & !charging & usb",
-        "x": 354,
-        "y": 8,
-        "size": 16,
-        "icon": "bluetooth",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "bluetooth_connected & !charging & !usb",
-        "x": 374,
-        "y": 8,
-        "size": 16,
-        "icon": "bluetooth",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "wifi_connected & charging & usb & bluetooth_connected",
-        "x": 314,
-        "y": 8,
-        "size": 16,
-        "icon": "wifi",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "wifi_connected & charging & usb & !bluetooth_connected | wifi_connected & charging & !usb & bluetooth_connected | wifi_connected & !charging & usb & bluetooth_connected",
-        "x": 334,
-        "y": 8,
-        "size": 16,
-        "icon": "wifi",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "wifi_connected & charging & !usb & !bluetooth_connected | wifi_connected & !charging & usb & !bluetooth_connected | wifi_connected & !charging & !usb & bluetooth_connected",
-        "x": 354,
-        "y": 8,
-        "size": 16,
-        "icon": "wifi",
-        "color": "text"
-      },
-      {
-        "type": "icon",
-        "if": "wifi_connected & !charging & !usb & !bluetooth_connected",
-        "x": 374,
-        "y": 8,
-        "size": 16,
-        "icon": "wifi",
-        "color": "text"
-      },
-      {
-        "type": "rect",
-        "x": 400,
-        "y": 10,
-        "w": 22,
-        "h": 12,
-        "radius": 3,
+        "type": "text",
+        "if": "has_clock & charging & !usb & !bluetooth_connected & !wifi_connected",
+        "x": 307,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
         "color": "text",
-        "stroke": 1
+        "align": "right"
       },
       {
-        "type": "rect",
-        "x": 423,
-        "y": 13,
-        "w": 2,
-        "h": 4,
+        "type": "icon",
+        "if": "charging & !usb & !bluetooth_connected & wifi_connected",
+        "x": 396,
+        "y": 10,
+        "size": 16,
+        "icon": "bolt",
+        "color": "success"
+      },
+      {
+        "type": "icon",
+        "if": "charging & !usb & !bluetooth_connected & wifi_connected",
+        "x": 369,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
         "color": "text"
       },
       {
-        "type": "bar",
-        "if": "!battery_low",
-        "x": 402,
-        "y": 11,
-        "w": 18,
-        "h": 9,
-        "value": "battery",
-        "track": "clear",
-        "fill": "text",
-        "radius": 1
+        "type": "text",
+        "if": "has_clock & charging & !usb & !bluetooth_connected & wifi_connected",
+        "x": 283,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
       },
       {
-        "type": "bar",
-        "if": "battery_low",
-        "x": 402,
-        "y": 11,
-        "w": 18,
-        "h": 9,
-        "value": "battery",
-        "track": "clear",
-        "fill": "danger",
-        "radius": 1
+        "type": "icon",
+        "if": "charging & !usb & bluetooth_connected & !wifi_connected",
+        "x": 396,
+        "y": 10,
+        "size": 16,
+        "icon": "bolt",
+        "color": "success"
+      },
+      {
+        "type": "icon",
+        "if": "charging & !usb & bluetooth_connected & !wifi_connected",
+        "x": 369,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & charging & !usb & bluetooth_connected & !wifi_connected",
+        "x": 283,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "charging & !usb & bluetooth_connected & wifi_connected",
+        "x": 396,
+        "y": 10,
+        "size": 16,
+        "icon": "bolt",
+        "color": "success"
+      },
+      {
+        "type": "icon",
+        "if": "charging & !usb & bluetooth_connected & wifi_connected",
+        "x": 369,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "charging & !usb & bluetooth_connected & wifi_connected",
+        "x": 345,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & charging & !usb & bluetooth_connected & wifi_connected",
+        "x": 259,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & !bluetooth_connected & !wifi_connected",
+        "x": 396,
+        "y": 10,
+        "size": 16,
+        "icon": "bolt",
+        "color": "success"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & !bluetooth_connected & !wifi_connected",
+        "x": 371,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & charging & usb & !bluetooth_connected & !wifi_connected",
+        "x": 283,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & !bluetooth_connected & wifi_connected",
+        "x": 396,
+        "y": 10,
+        "size": 16,
+        "icon": "bolt",
+        "color": "success"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & !bluetooth_connected & wifi_connected",
+        "x": 371,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & !bluetooth_connected & wifi_connected",
+        "x": 345,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & charging & usb & !bluetooth_connected & wifi_connected",
+        "x": 259,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & bluetooth_connected & !wifi_connected",
+        "x": 396,
+        "y": 10,
+        "size": 16,
+        "icon": "bolt",
+        "color": "success"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & bluetooth_connected & !wifi_connected",
+        "x": 371,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & bluetooth_connected & !wifi_connected",
+        "x": 345,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & charging & usb & bluetooth_connected & !wifi_connected",
+        "x": 259,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & bluetooth_connected & wifi_connected",
+        "x": 396,
+        "y": 10,
+        "size": 16,
+        "icon": "bolt",
+        "color": "success"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & bluetooth_connected & wifi_connected",
+        "x": 371,
+        "y": 9,
+        "size": 18,
+        "icon": "usb",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & bluetooth_connected & wifi_connected",
+        "x": 345,
+        "y": 7,
+        "size": 22,
+        "icon": "bluetooth",
+        "color": "text"
+      },
+      {
+        "type": "icon",
+        "if": "charging & usb & bluetooth_connected & wifi_connected",
+        "x": 321,
+        "y": 7,
+        "size": 22,
+        "icon": "wifi",
+        "color": "text"
+      },
+      {
+        "type": "text",
+        "if": "has_clock & charging & usb & bluetooth_connected & wifi_connected",
+        "x": 235,
+        "y": 2,
+        "w": 80,
+        "h": 32,
+        "text": "{clock}",
+        "font": "body",
+        "color": "text",
+        "align": "right"
       }
     ],
     "row": [
@@ -301,8 +693,8 @@
         "type": "icon",
         "if": "play_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "play",
         "color": "accent"
       },
@@ -310,8 +702,8 @@
         "type": "icon",
         "if": "shuffle_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "shuffle",
         "color": "accent"
       },
@@ -406,18 +798,18 @@
       {
         "type": "icon",
         "if": "current & !check & !toggle",
-        "x": 450,
-        "y": 9,
-        "size": 18,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "note",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "chevron & !current",
-        "x": 452,
-        "y": 10,
-        "size": 16,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "chevron",
         "color": "text"
       },
@@ -486,9 +878,9 @@
       {
         "type": "icon",
         "if": "check & checked",
-        "x": 447,
-        "y": 11,
-        "size": 14,
+        "x": 439,
+        "y": 7,
+        "size": 22,
         "icon": "check",
         "color": "text"
       }
@@ -548,8 +940,8 @@
         "type": "icon",
         "if": "play_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "play",
         "color": "text"
       },
@@ -557,8 +949,8 @@
         "type": "icon",
         "if": "shuffle_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "shuffle",
         "color": "text"
       },
@@ -640,18 +1032,18 @@
       {
         "type": "icon",
         "if": "current & !check & !toggle",
-        "x": 450,
-        "y": 9,
-        "size": 18,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "note",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "chevron & !current",
-        "x": 452,
-        "y": 10,
-        "size": 16,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "chevron",
         "color": "text"
       },
@@ -720,9 +1112,9 @@
       {
         "type": "icon",
         "if": "check & checked",
-        "x": 447,
-        "y": 11,
-        "size": 14,
+        "x": 439,
+        "y": 7,
+        "size": 22,
         "icon": "check",
         "color": "accent"
       },
@@ -792,8 +1184,8 @@
         "type": "icon",
         "if": "play_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "play",
         "color": "accent"
       },
@@ -801,8 +1193,8 @@
         "type": "icon",
         "if": "shuffle_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "shuffle",
         "color": "accent"
       },
@@ -884,18 +1276,18 @@
       {
         "type": "icon",
         "if": "current & !check & !toggle",
-        "x": 450,
-        "y": 9,
-        "size": 18,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "note",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "chevron & !current",
-        "x": 452,
-        "y": 10,
-        "size": 16,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "chevron",
         "color": "text"
       },
@@ -964,9 +1356,9 @@
       {
         "type": "icon",
         "if": "check & checked",
-        "x": 447,
-        "y": 11,
-        "size": 14,
+        "x": 439,
+        "y": 7,
+        "size": 22,
         "icon": "check",
         "color": "text"
       }
@@ -1025,8 +1417,8 @@
         "type": "icon",
         "if": "play_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "play",
         "color": "text"
       },
@@ -1034,8 +1426,8 @@
         "type": "icon",
         "if": "shuffle_all",
         "x": 16,
-        "y": 8,
-        "size": 20,
+        "y": 7,
+        "size": 22,
         "icon": "shuffle",
         "color": "text"
       },
@@ -1117,18 +1509,18 @@
       {
         "type": "icon",
         "if": "current & !check & !toggle",
-        "x": 450,
-        "y": 9,
-        "size": 18,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "note",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "chevron & !current",
-        "x": 452,
-        "y": 10,
-        "size": 16,
+        "x": 446,
+        "y": 7,
+        "size": 22,
         "icon": "chevron",
         "color": "text"
       },
@@ -1197,9 +1589,9 @@
       {
         "type": "icon",
         "if": "check & checked",
-        "x": 447,
-        "y": 11,
-        "size": 14,
+        "x": 439,
+        "y": 7,
+        "size": 22,
         "icon": "check",
         "color": "accent"
       },
@@ -1288,9 +1680,9 @@
       {
         "type": "icon",
         "if": "chevron",
-        "x": 376,
-        "y": 10,
-        "size": 16,
+        "x": 370,
+        "y": 7,
+        "size": 22,
         "icon": "chevron",
         "color": "text"
       },
@@ -1359,9 +1751,9 @@
       {
         "type": "icon",
         "if": "check & checked",
-        "x": 375,
-        "y": 11,
-        "size": 14,
+        "x": 367,
+        "y": 7,
+        "size": 22,
         "icon": "check",
         "color": "text"
       }
@@ -1414,9 +1806,9 @@
       {
         "type": "icon",
         "if": "chevron",
-        "x": 376,
-        "y": 10,
-        "size": 16,
+        "x": 370,
+        "y": 7,
+        "size": 22,
         "icon": "chevron",
         "color": "text"
       },
@@ -1485,9 +1877,9 @@
       {
         "type": "icon",
         "if": "check & checked",
-        "x": 375,
-        "y": 11,
-        "size": 14,
+        "x": 367,
+        "y": 7,
+        "size": 22,
         "icon": "check",
         "color": "accent"
       },
@@ -1691,9 +2083,9 @@
       },
       {
         "type": "icon",
-        "x": 32,
-        "y": 7,
-        "size": 18,
+        "x": 30,
+        "y": 5,
+        "size": 22,
         "icon": "speaker",
         "color": "text"
       },
@@ -1758,8 +2150,8 @@
         "type": "icon",
         "if": "error",
         "x": 114,
-        "y": 11,
-        "size": 18,
+        "y": 9,
+        "size": 22,
         "icon": "warning",
         "color": "text"
       },
@@ -1767,8 +2159,8 @@
         "type": "icon",
         "if": "!error",
         "x": 114,
-        "y": 11,
-        "size": 18,
+        "y": 9,
+        "size": 22,
         "icon": "info",
         "color": "text"
       },
@@ -1787,9 +2179,9 @@
     "empty": [
       {
         "type": "icon",
-        "x": 222,
-        "y": 112,
-        "size": 36,
+        "x": 229,
+        "y": 119,
+        "size": 22,
         "icon": "folder",
         "color": "text"
       },
@@ -2330,9 +2722,9 @@
       {
         "type": "icon",
         "if": "!has_art",
-        "x": 354,
-        "y": 100,
-        "size": 36,
+        "x": 361,
+        "y": 107,
+        "size": 22,
         "icon": "note",
         "color": "text"
       },
@@ -2364,18 +2756,18 @@
       {
         "type": "icon",
         "if": "has_track & playing",
-        "x": 362,
-        "y": 213,
-        "size": 20,
+        "x": 361,
+        "y": 212,
+        "size": 22,
         "icon": "pause",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "has_track & !playing",
-        "x": 362,
-        "y": 213,
-        "size": 20,
+        "x": 361,
+        "y": 212,
+        "size": 22,
         "icon": "play",
         "color": "text"
       },
@@ -2480,8 +2872,8 @@
         "type": "icon",
         "if": "favorite",
         "x": 438,
-        "y": 60,
-        "size": 20,
+        "y": 59,
+        "size": 22,
         "icon": "heart",
         "color": "text"
       },
@@ -2533,8 +2925,8 @@
         "type": "icon",
         "if": "eq",
         "x": 222,
-        "y": 182,
-        "size": 18,
+        "y": 180,
+        "size": 22,
         "icon": "eq",
         "color": "text"
       },
@@ -2542,17 +2934,17 @@
         "type": "icon",
         "if": "normalise & !eq",
         "x": 222,
-        "y": 182,
-        "size": 18,
+        "y": 180,
+        "size": 22,
         "icon": "normalise",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "normalise & eq",
-        "x": 246,
-        "y": 182,
-        "size": 18,
+        "x": 248,
+        "y": 180,
+        "size": 22,
         "icon": "normalise",
         "color": "text"
       },
@@ -2560,26 +2952,26 @@
         "type": "icon",
         "if": "crossfade & !eq & !normalise",
         "x": 222,
-        "y": 182,
-        "size": 18,
+        "y": 180,
+        "size": 22,
         "icon": "crossfade",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "crossfade & eq & !normalise | crossfade & !eq & normalise",
-        "x": 246,
-        "y": 182,
-        "size": 18,
+        "x": 248,
+        "y": 180,
+        "size": 22,
         "icon": "crossfade",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "crossfade & eq & normalise",
-        "x": 270,
-        "y": 182,
-        "size": 18,
+        "x": 274,
+        "y": 180,
+        "size": 22,
         "icon": "crossfade",
         "color": "text"
       },
@@ -2587,26 +2979,26 @@
         "type": "icon",
         "if": "gapless & !crossfade & !eq & !normalise",
         "x": 222,
-        "y": 182,
-        "size": 18,
+        "y": 180,
+        "size": 22,
         "icon": "gapless",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "gapless & !crossfade & eq & !normalise | gapless & !crossfade & !eq & normalise",
-        "x": 246,
-        "y": 182,
-        "size": 18,
+        "x": 248,
+        "y": 180,
+        "size": 22,
         "icon": "gapless",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "gapless & !crossfade & eq & normalise",
-        "x": 270,
-        "y": 182,
-        "size": 18,
+        "x": 274,
+        "y": 180,
+        "size": 22,
         "icon": "gapless",
         "color": "text"
       },
@@ -2698,8 +3090,8 @@
         "type": "icon",
         "if": "output_headphones",
         "x": 16,
-        "y": 314,
-        "size": 18,
+        "y": 312,
+        "size": 22,
         "icon": "headphones",
         "color": "text"
       },
@@ -2707,8 +3099,8 @@
         "type": "icon",
         "if": "output_speaker",
         "x": 16,
-        "y": 314,
-        "size": 18,
+        "y": 312,
+        "size": 22,
         "icon": "speaker",
         "color": "text"
       },
@@ -2716,17 +3108,17 @@
         "type": "icon",
         "if": "output_bluetooth",
         "x": 16,
-        "y": 314,
-        "size": 18,
+        "y": 312,
+        "size": 22,
         "icon": "bluetooth",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "sleep",
-        "x": 222,
-        "y": 214,
-        "size": 18,
+        "x": 220,
+        "y": 212,
+        "size": 22,
         "icon": "moon",
         "color": "text"
       },
@@ -3660,18 +4052,18 @@
       {
         "type": "icon",
         "if": "danger",
-        "x": 78,
-        "y": 100,
-        "size": 26,
+        "x": 80,
+        "y": 102,
+        "size": 22,
         "icon": "warning",
         "color": "text"
       },
       {
         "type": "icon",
         "if": "!danger",
-        "x": 78,
-        "y": 100,
-        "size": 26,
+        "x": 80,
+        "y": 102,
+        "size": 22,
         "icon": "info",
         "color": "text"
       },
