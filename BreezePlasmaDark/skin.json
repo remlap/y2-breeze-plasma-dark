@@ -174,7 +174,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & !bluetooth_connected & !wifi_connected",
-        "x": 327,
+        "x": 328,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -186,7 +186,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 389,
+        "x": 390,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -195,7 +195,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 303,
+        "x": 304,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -207,7 +207,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 389,
+        "x": 390,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -216,7 +216,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 303,
+        "x": 304,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -228,7 +228,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 389,
+        "x": 390,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -237,7 +237,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -246,7 +246,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 279,
+        "x": 280,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -258,7 +258,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -267,7 +267,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 303,
+        "x": 304,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -279,7 +279,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -288,7 +288,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -297,7 +297,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 279,
+        "x": 280,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -309,7 +309,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -318,7 +318,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -327,7 +327,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 279,
+        "x": 280,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -339,7 +339,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -348,7 +348,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -357,7 +357,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & wifi_connected",
-        "x": 341,
+        "x": 342,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -366,7 +366,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & bluetooth_connected & wifi_connected",
-        "x": 255,
+        "x": 256,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -378,7 +378,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & !bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -387,7 +387,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & !bluetooth_connected & !wifi_connected",
-        "x": 307,
+        "x": 308,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -399,7 +399,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -408,7 +408,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 369,
+        "x": 370,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -417,7 +417,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 283,
+        "x": 284,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -429,7 +429,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -438,7 +438,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 369,
+        "x": 370,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -447,7 +447,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 283,
+        "x": 284,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -459,7 +459,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -468,7 +468,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 369,
+        "x": 370,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -477,7 +477,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -486,7 +486,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 259,
+        "x": 260,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -498,7 +498,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -507,7 +507,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -516,7 +516,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 283,
+        "x": 284,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -528,7 +528,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -537,7 +537,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -546,7 +546,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -555,7 +555,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 259,
+        "x": 260,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -567,7 +567,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -576,7 +576,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -585,7 +585,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -594,7 +594,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 259,
+        "x": 260,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -606,7 +606,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -615,7 +615,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -624,7 +624,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -633,7 +633,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 321,
+        "x": 322,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -642,7 +642,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & bluetooth_connected & wifi_connected",
-        "x": 235,
+        "x": 236,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2529,7 +2529,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & !bluetooth_connected & !wifi_connected",
-        "x": 327,
+        "x": 328,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2541,7 +2541,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 389,
+        "x": 390,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2550,7 +2550,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 303,
+        "x": 304,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2562,7 +2562,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 389,
+        "x": 390,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2571,7 +2571,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 303,
+        "x": 304,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2583,7 +2583,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 389,
+        "x": 390,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2592,7 +2592,7 @@
       {
         "type": "icon",
         "if": "!charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2601,7 +2601,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 279,
+        "x": 280,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2613,7 +2613,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2622,7 +2622,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 303,
+        "x": 304,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2634,7 +2634,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2643,7 +2643,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2652,7 +2652,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 279,
+        "x": 280,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2664,7 +2664,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2673,7 +2673,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2682,7 +2682,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 279,
+        "x": 280,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2694,7 +2694,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & wifi_connected",
-        "x": 391,
+        "x": 392,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2703,7 +2703,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & wifi_connected",
-        "x": 365,
+        "x": 366,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2712,7 +2712,7 @@
       {
         "type": "icon",
         "if": "!charging & usb & bluetooth_connected & wifi_connected",
-        "x": 341,
+        "x": 342,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2721,7 +2721,7 @@
       {
         "type": "text",
         "if": "has_clock & !charging & usb & bluetooth_connected & wifi_connected",
-        "x": 255,
+        "x": 256,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2733,7 +2733,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & !bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2742,7 +2742,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & !bluetooth_connected & !wifi_connected",
-        "x": 307,
+        "x": 308,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2754,7 +2754,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2763,7 +2763,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 369,
+        "x": 370,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2772,7 +2772,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & !bluetooth_connected & wifi_connected",
-        "x": 283,
+        "x": 284,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2784,7 +2784,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2793,7 +2793,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 369,
+        "x": 370,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2802,7 +2802,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & bluetooth_connected & !wifi_connected",
-        "x": 283,
+        "x": 284,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2814,7 +2814,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2823,7 +2823,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 369,
+        "x": 370,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2832,7 +2832,7 @@
       {
         "type": "icon",
         "if": "charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2841,7 +2841,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & !usb & bluetooth_connected & wifi_connected",
-        "x": 259,
+        "x": 260,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2853,7 +2853,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2862,7 +2862,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2871,7 +2871,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & !bluetooth_connected & !wifi_connected",
-        "x": 283,
+        "x": 284,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2883,7 +2883,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2892,7 +2892,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2901,7 +2901,7 @@
       {
         "type": "icon",
         "if": "charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2910,7 +2910,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & !bluetooth_connected & wifi_connected",
-        "x": 259,
+        "x": 260,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2922,7 +2922,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2931,7 +2931,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2940,7 +2940,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2949,7 +2949,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & bluetooth_connected & !wifi_connected",
-        "x": 259,
+        "x": 260,
         "y": 2,
         "w": 80,
         "h": 32,
@@ -2961,7 +2961,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 396,
+        "x": 397,
         "y": 10,
         "size": 16,
         "icon": "bolt",
@@ -2970,7 +2970,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 371,
+        "x": 372,
         "y": 9,
         "size": 18,
         "icon": "usb",
@@ -2979,7 +2979,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 345,
+        "x": 346,
         "y": 7,
         "size": 22,
         "icon": "bluetooth",
@@ -2988,7 +2988,7 @@
       {
         "type": "icon",
         "if": "charging & usb & bluetooth_connected & wifi_connected",
-        "x": 321,
+        "x": 322,
         "y": 7,
         "size": 22,
         "icon": "wifi",
@@ -2997,7 +2997,7 @@
       {
         "type": "text",
         "if": "has_clock & charging & usb & bluetooth_connected & wifi_connected",
-        "x": 235,
+        "x": 236,
         "y": 2,
         "w": 80,
         "h": 32,
