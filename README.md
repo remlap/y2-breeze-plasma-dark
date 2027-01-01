@@ -12,7 +12,7 @@ It uses the Breeze Dark palette, Noto Sans text and Reborn's own white icons.
 - **Fonts:** Noto Sans Regular and SemiBold at five sizes: small (13), body (15), label (16, semibold), title (19) and head (22) px. The top bar uses Reborn's built-in SemiBold faces (15 px for the title and clock, 13 px for the battery number) to match Reborn's stock bar.
 - **Lines and corners:** 1 px `line` for separators inside lists and cards, `border` only for outlines around cards, cover art and panels. Corner radius is 4 for row art, the Home, Now Playing and scrub cover art, highlights, buttons and check boxes, 8 for switch tracks and sheets, and 10 for dialogs. The Artist page album covers and Cover Flow covers are square (`cover_shape`: `square`).
 - **Top bar:** 32 px high, in Reborn's own style: back arrow at x 11, SemiBold title at x 44, and Reborn's stock status row at the right (clock, Wi-Fi, Bluetooth, USB, charge, battery number and battery). Home has a small vinyl icon (`vinyl`) where other pages have the back arrow.
-- **Layout:** a small Places heading and list on the Home page with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music, folder, Radio, Audiobooks and Book lists look like Dolphin's Details view: a `Name` / `Details` header, 36 px rows, a 3 px grey scrollbar and a 16 px bottom position bar. The Now Playing and Home progress bars have a small white round knob. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow). On Now Playing the output icon and label are `muted`, at x 16 and x 44, and line up with the `Playing` text on the right. Subtitles, times, counts and row details use `muted` grey.
+- **Layout:** a small Places heading and list on the Home page with cover and playing info, and a full Now Playing page with artwork, quality line and output status. Music, folder, Radio, Audiobooks and Book lists look like Dolphin's Details view: a `Name` / `Details` header, 36 px rows, a 3 px grey scrollbar and a 16 px bottom position bar. The Now Playing and Home progress bars have a small white round knob. Now Playing has a three-row VU meter card (BASS, MID, HIGH) with segmented bars that show the audio level, in Breeze green, yellow and red, and the option icons sit in a row under the cover. Also a landscape volume bar with a horn icon, and styled menus, dialogs, sheets, toasts and keyboard. Page text, rows and icons line up at 16 px from the left edge (44 px after a back arrow). On Now Playing the output icon and label are `muted`, at x 16 and x 44, and line up with the `Playing` text on the right. Subtitles, times, counts and row details use `muted` grey.
 - **Highlight rule:** the selected row in lists, pages, on the Home pane, in slide-up menus and in dialogs is an inset rounded KDE Breeze blue block (`#3DAEE9`) with white text, a 4 px inset and radius 4. In lists it stops before the scrollbar, or 4 px before the right edge when no scrollbar shows.
 - **Focus:** check boxes and off switches keep their normal grey look when a row is focused and gain a thin white outline ring around them. An on switch on a focused row swaps colours: a white track with a blue knob, so it stands out from the blue highlight.
 - **Icons:** Reborn's own icons, tinted by the skin so they take the right colour on every screen. The battery icon is drawn like Reborn's own: a rounded outline, a nub and a bar that shows the real battery level (red when low). The volume popup uses Reborn's speaker icon. A missing cover uses Reborn's own picture. Menus and dialogs use one soft shadow layer.
@@ -51,7 +51,7 @@ Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genre
 
 ## Install
 
-The current version is **1.4**. It needs Reborn Beta 9.3.65 or later.
+The current version is **1.5**. It needs Reborn Beta 9.3.65 or later.
 
 There are no release downloads. Get the skin from the repo:
 
@@ -75,6 +75,7 @@ After you change any file inside the skin, copy the folder again and pick the sk
 BreezePlasmaDark/
   skin.json          the whole skin: palette, fonts, images, parts, screens
   images/tick.png    an invisible picture used so the time on Home redraws every second
+  images/meter_off.png, images/meter_on.png  segmented VU meter blocks (from CoverGlow, CC-BY-4.0)
   fonts/             Noto Sans Regular and SemiBold, with the OFL licence
   README.txt         plain text readme for the skin store (no Markdown)
   LICENSE.txt        licence and credits
@@ -84,6 +85,11 @@ LICENSE.txt          licence and credits (copy of the skin licence)
 ## Changelog
 
 Changes in each version, newest first.
+
+### 1.5
+
+- Now Playing redesigned around a VU meter. A rounded `window` card with a `border` outline sits in the right column (x 222 to 468, y 160 to 248) with three rows, `BASS`, `MID` and `HIGH`, and 174 px segmented bars that follow `level_bass`, `level_mid` and `level_high` while playing. The lit blocks change colour along the bar: Breeze green `#27AE60` for the first 16, yellow `#FDBD3F` for the next 3 and red `#DA4453` for the last 3, with `#31363B` off blocks. The blocks use the meter texture pattern of the CoverGlow skin by Frostie6ix and Codex (CC-BY-4.0), cut to 22 blocks and recoloured; credit is in `LICENSE.txt`.
+- Now Playing: the cover is 160 px at x 16, y 48. The option icons (EQ, normalise, crossfade, gapless, shuffle, repeat and the sleep moon) now sit in a row under the cover at y 214, and the sleep icon no longer shows the time text. The scrub bar, time row and output row moved down 6 px (y 262, 284 and 317) to leave 14 px between the VU card and the scrub bar.
 
 ### 1.4
 
@@ -153,7 +159,7 @@ Changes in each version, newest first.
 ## Credits and licence
 
 - **Breeze Dark colours** come from the KDE Breeze project: <https://invent.kde.org/plasma/breeze>.
-- **Icons and pictures** all come from Reborn itself. The skin ships no Breeze images.
+- **Icons and pictures** all come from Reborn itself, except the VU meter blocks (`images/meter_off.png`, `images/meter_on.png`). These are adapted from the meter textures of the CoverGlow skin by Frostie6ix and Codex (CC-BY-4.0), cut to 22 blocks and recoloured (see `LICENSE.txt`). The skin ships no Breeze images.
 - **Fonts:** Noto Sans, licensed under the SIL Open Font License 1.1; see `BreezePlasmaDark/fonts/OFL.txt`.
 - The skin files themselves are released under CC0 1.0. See `LICENSE.txt` or `BreezePlasmaDark/LICENSE.txt`.
 
