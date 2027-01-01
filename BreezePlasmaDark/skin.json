@@ -3391,9 +3391,9 @@
       {
         "type": "bar",
         "if": "has_track",
-        "x": 277,
+        "x": 280,
         "y": 202,
-        "w": 191,
+        "w": 188,
         "h": 5,
         "value": "progress",
         "track": "track",
