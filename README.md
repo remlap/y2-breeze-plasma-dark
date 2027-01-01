@@ -51,7 +51,7 @@ Home, Now Playing, Up Next / queue, library lists (artists, albums, songs, genre
 
 ## Install
 
-The current version is **1.5**. It needs Reborn Beta 9.3.65 or later.
+The current version is **1.6**. It needs Reborn Beta 9.3.65 or later.
 
 There are no release downloads. Get the skin from the repo:
 
@@ -85,6 +85,11 @@ LICENSE.txt          licence and credits (copy of the skin licence)
 ## Changelog
 
 Changes in each version, newest first.
+
+### 1.6
+
+- VU meter: the three rows now always draw their grey `#31363B` off blocks when nothing plays or playback is paused. Before, the bars were only drawn while playing, so the card sat empty when idle.
+- The Now Playing option icons are packed left to right with no gaps, each in the next 24 px slot at y 224. Before, fixed slots could draw two icons on top of each other when shuffle, repeat or sleep were on.
 
 ### 1.5
 
