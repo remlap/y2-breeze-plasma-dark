@@ -63,6 +63,7 @@ After you change any file inside the skin, copy the folder again and pick the sk
 
 ## Notes and limits
 
+- **Smooth Scrolling:** turn **Settings → Customize → Smooth Scrolling** off. With it on, scrolled rows glide for about 190 ms behind the highlight, which looks like a bounce. This motion comes from Reborn itself, not from the skin, and it applies to both Reborn's own pages and the skin's lists.
 - **Status row places are fixed.** The clock, Wi-Fi, Bluetooth, USB, charge, battery number and battery use the places from Reborn's stock bar code (`status_cluster`), at 24 px icon steps and 8 px between the battery number and the battery. The places are worked out for a 3-digit number (100). Stock moves the icons with the width of the number; a skin has fixed places, so at 72 the icons stay left of where stock puts them.
 - **Screenshots use preview data.** They were rendered with the Reborn preview tool, not taken on a player. Cover art in them is placeholder art from the tool. The year on Now Playing and Cover Flow, the charging state on Settings and the 72 battery number come from preview fixture data.
 - **`images/tick.png`** is an invisible two-frame picture used on Home so the remaining-time text redraws every second, because Reborn only redraws other screens on state changes.
@@ -75,6 +76,7 @@ BreezePlasmaDark/
   skin.json          the whole skin: palette, fonts, images, parts, screens
   images/tick.png    an invisible picture used so the time on Home redraws every second
   fonts/             Noto Sans Regular and SemiBold, with the OFL licence
+  README.txt         plain text readme for the skin store (no Markdown)
   LICENSE.txt        licence and credits
 LICENSE.txt          licence and credits (copy of the skin licence)
 ```
