@@ -88,8 +88,8 @@ Changes in each version, newest first.
 
 ### 1.5
 
-- Now Playing redesigned around a VU meter. A rounded `window` card with a `border` outline sits in the right column (x 222 to 468, y 160 to 248) with three rows, `BASS`, `MID` and `HIGH`, and 174 px segmented bars that follow `level_bass`, `level_mid` and `level_high` while playing. The lit blocks change colour along the bar: Breeze green `#27AE60` for the first 16, yellow `#FDBD3F` for the next 3 and red `#DA4453` for the last 3, with `#31363B` off blocks. The blocks use the meter texture pattern of the CoverGlow skin by Frostie6ix and Codex (CC-BY-4.0), cut to 22 blocks and recoloured; credit is in `LICENSE.txt`.
-- Now Playing: the cover is 160 px at x 16, y 48. The option icons (EQ, normalise, crossfade, gapless, shuffle, repeat and the sleep moon) now sit in a row under the cover at y 214, and the sleep icon no longer shows the time text. The scrub bar, time row and output row moved down 6 px (y 262, 284 and 317) to leave 14 px between the VU card and the scrub bar.
+- Now Playing redesigned around a VU meter. A rounded `window` card with a `border` outline sits in the right column (x 200 to 468, y 160 to 248) with three rows, `BASS`, `MID` and `HIGH`, and 190 px segmented bars that follow `level_bass`, `level_mid` and `level_high` while playing. The lit blocks change colour along the bar: Breeze green `#27AE60` for the first 18, yellow `#FDBD3F` for the next 3 and red `#DA4453` for the last 3, with `#31363B` off blocks. The three rows stay on screen as grey off blocks when nothing plays or playback is paused. The blocks use the meter texture pattern of the CoverGlow skin by Frostie6ix and Codex (CC-BY-4.0), cut to 24 blocks and recoloured; credit is in `LICENSE.txt`.
+- Now Playing: the cover is 160 px at x 16, y 48. The right column starts at x 200, 24 px after the cover. The option icons (EQ, normalise, crossfade, gapless, shuffle, repeat and the sleep moon) now sit in a row under the cover at y 224, packed left to right with no gaps (each takes the next 24 px slot), and the sleep icon no longer shows the time text. The scrub bar, time row and output row moved down 6 px (y 262, 284 and 317) to leave 14 px between the VU card and the scrub bar.
 
 ### 1.4
 
@@ -159,7 +159,7 @@ Changes in each version, newest first.
 ## Credits and licence
 
 - **Breeze Dark colours** come from the KDE Breeze project: <https://invent.kde.org/plasma/breeze>.
-- **Icons and pictures** all come from Reborn itself, except the VU meter blocks (`images/meter_off.png`, `images/meter_on.png`). These are adapted from the meter textures of the CoverGlow skin by Frostie6ix and Codex (CC-BY-4.0), cut to 22 blocks and recoloured (see `LICENSE.txt`). The skin ships no Breeze images.
+- **Icons and pictures** all come from Reborn itself, except the VU meter blocks (`images/meter_off.png`, `images/meter_on.png`). These are adapted from the meter textures of the CoverGlow skin by Frostie6ix and Codex (CC-BY-4.0), cut to 24 blocks and recoloured (see `LICENSE.txt`). The skin ships no Breeze images.
 - **Fonts:** Noto Sans, licensed under the SIL Open Font License 1.1; see `BreezePlasmaDark/fonts/OFL.txt`.
 - The skin files themselves are released under CC0 1.0. See `LICENSE.txt` or `BreezePlasmaDark/LICENSE.txt`.
 

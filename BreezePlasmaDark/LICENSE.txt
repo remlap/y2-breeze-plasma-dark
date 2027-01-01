@@ -24,9 +24,9 @@ images/meter_off.png and images/meter_on.png are adapted from the meter
 textures of the CoverGlow skin for Y2Reborn by Frostie6ix and Codex
 (https://github.com/SchulzCode/Y2Reborn/tree/main/community-skins/coverglow),
 licensed CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/).
-Changes: the block pattern is the same, cut to 22 blocks, and recoloured to
+Changes: the block pattern is the same, cut to 24 blocks, and recoloured to
 the Breeze colours: #31363B for the off blocks, and #27AE60 green, #FDBD3F
-yellow and #DA4453 red for the lit blocks (16, 3 and 3 blocks).
+yellow and #DA4453 red for the lit blocks (18, 3 and 3 blocks).
 
 Fonts
 -----

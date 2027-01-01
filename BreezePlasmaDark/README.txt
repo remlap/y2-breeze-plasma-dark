@@ -42,9 +42,10 @@ Now Playing: the cover is on the left, with title, artist, album, year and
 quality on the right. A VU meter card under them has three rows, BASS, MID
 and HIGH, with segmented bars that follow the music while it plays. The lit
 blocks are green for low level, yellow near the top and red near the full
-mark. The option icons (EQ, normalise, crossfade, gapless, shuffle, repeat
-and the sleep moon) sit in a row under the cover. The sleep moon shows the
-timer is set, with no time text.
+mark. When nothing plays or playback is paused, the three rows show grey off
+blocks. The option icons (EQ, normalise, crossfade, gapless, shuffle, repeat
+and the sleep moon) sit in a row under the cover, packed left to right with
+no gaps. The sleep moon shows the timer is set, with no time text.
 
 Pages covered: Home, Now Playing, Up Next, library lists (artists, albums,
 songs, genres, folders), Radio, Audiobooks, Book, Album, Search, Cover Flow,
@@ -91,7 +92,7 @@ Breeze Dark colours come from the KDE Breeze project.
 Icons and pictures come from Reborn itself, except the VU meter blocks
 (images/meter_off.png and images/meter_on.png). These are adapted from the
 meter textures of the CoverGlow skin by Frostie6ix and Codex (CC-BY-4.0),
-cut to 22 blocks and recoloured. See LICENSE.txt for the details.
+cut to 24 blocks and recoloured. See LICENSE.txt for the details.
 The skin ships no Breeze images.
 Fonts are Noto Sans, licensed under the SIL Open Font License 1.1. See
 fonts/OFL.txt.
