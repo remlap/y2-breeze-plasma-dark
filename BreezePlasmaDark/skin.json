@@ -3,7 +3,7 @@
   "name": "Breeze Plasma Dark",
   "author": "remlap",
   "version": "1.4",
-  "description": "KDE Plasma Breeze Dark colours, Noto Sans, and Reborn's own icons. Artist page and Cover Flow album covers are square.",
+  "description": "A KDE Plasma Breeze Dark skin with Noto Sans text.",
   "cover_shape": "square",
   "palette": {
     "bg": "#1B1E20",
