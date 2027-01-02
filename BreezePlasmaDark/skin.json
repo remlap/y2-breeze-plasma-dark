@@ -2,7 +2,7 @@
   "format": 1,
   "name": "Breeze Plasma Dark",
   "author": "remlap",
-  "version": "1.6",
+  "version": "1.7",
   "description": "A KDE Plasma Breeze Dark skin with Noto Sans text.",
   "cover_shape": "square",
   "palette": {
@@ -2990,7 +2990,7 @@
         "type": "art",
         "x": 16,
         "y": 48,
-        "size": 160,
+        "size": 168,
         "source": "current",
         "radius": 4
       },
@@ -2998,8 +2998,8 @@
         "type": "rect",
         "x": 16,
         "y": 48,
-        "w": 160,
-        "h": 160,
+        "w": 168,
+        "h": 168,
         "radius": 4,
         "color": "border",
         "stroke": 1,
@@ -3008,7 +3008,7 @@
       {
         "type": "text",
         "if": "!favorite",
-        "x": 200,
+        "x": 196,
         "y": 42,
         "w": 268,
         "h": 34,
@@ -3020,7 +3020,7 @@
       {
         "type": "text",
         "if": "favorite",
-        "x": 200,
+        "x": 196,
         "y": 42,
         "w": 236,
         "h": 34,
@@ -3032,7 +3032,7 @@
       {
         "type": "icon",
         "if": "favorite",
-        "x": 444,
+        "x": 440,
         "y": 48,
         "size": 22,
         "icon": "heart",
@@ -3040,7 +3040,7 @@
       },
       {
         "type": "text",
-        "x": 200,
+        "x": 196,
         "y": 76,
         "w": 268,
         "h": 26,
@@ -3051,7 +3051,7 @@
       },
       {
         "type": "text",
-        "x": 200,
+        "x": 196,
         "y": 102,
         "w": 268,
         "h": 24,
@@ -3062,7 +3062,7 @@
       },
       {
         "type": "text",
-        "x": 200,
+        "x": 196,
         "y": 130,
         "w": 80,
         "h": 18,
@@ -3072,7 +3072,7 @@
       },
       {
         "type": "text",
-        "x": 302,
+        "x": 298,
         "y": 130,
         "w": 166,
         "h": 18,
@@ -3084,7 +3084,7 @@
       },
       {
         "type": "rect",
-        "x": 200,
+        "x": 196,
         "y": 160,
         "w": 268,
         "h": 88,
@@ -3093,7 +3093,7 @@
       },
       {
         "type": "rect",
-        "x": 200,
+        "x": 196,
         "y": 160,
         "w": 268,
         "h": 88,
@@ -3103,7 +3103,7 @@
       },
       {
         "type": "text",
-        "x": 212,
+        "x": 208,
         "y": 174,
         "w": 40,
         "h": 14,
@@ -3113,7 +3113,7 @@
       },
       {
         "type": "bar",
-        "x": 264,
+        "x": 260,
         "y": 177,
         "w": 190,
         "h": 8,
@@ -3124,7 +3124,7 @@
       },
       {
         "type": "text",
-        "x": 212,
+        "x": 208,
         "y": 198,
         "w": 40,
         "h": 14,
@@ -3134,7 +3134,7 @@
       },
       {
         "type": "bar",
-        "x": 264,
+        "x": 260,
         "y": 201,
         "w": 190,
         "h": 8,
@@ -3145,7 +3145,7 @@
       },
       {
         "type": "text",
-        "x": 212,
+        "x": 208,
         "y": 222,
         "w": 40,
         "h": 14,
@@ -3155,7 +3155,7 @@
       },
       {
         "type": "bar",
-        "x": 264,
+        "x": 260,
         "y": 225,
         "w": 190,
         "h": 8,
@@ -3168,7 +3168,7 @@
         "type": "icon",
         "if": "eq",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "eq",
         "color": "text"
@@ -3177,7 +3177,7 @@
         "type": "icon",
         "if": "!eq & normalise",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "normalise",
         "color": "text"
@@ -3186,7 +3186,7 @@
         "type": "icon",
         "if": "eq & normalise",
         "x": 40,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "normalise",
         "color": "text"
@@ -3195,7 +3195,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & gapless",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "gapless",
         "color": "text"
@@ -3204,7 +3204,7 @@
         "type": "icon",
         "if": "!eq & !normalise & crossfade",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "crossfade",
         "color": "text"
@@ -3213,7 +3213,7 @@
         "type": "icon",
         "if": "!eq & normalise & !crossfade & gapless | eq & !normalise & !crossfade & gapless",
         "x": 40,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "gapless",
         "color": "text"
@@ -3222,7 +3222,7 @@
         "type": "icon",
         "if": "!eq & normalise & crossfade | eq & !normalise & crossfade",
         "x": 40,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "crossfade",
         "color": "text"
@@ -3231,7 +3231,7 @@
         "type": "icon",
         "if": "eq & normalise & !crossfade & gapless",
         "x": 64,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "gapless",
         "color": "text"
@@ -3240,7 +3240,7 @@
         "type": "icon",
         "if": "eq & normalise & crossfade",
         "x": 64,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "crossfade",
         "color": "text"
@@ -3249,7 +3249,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & shuffle",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "shuffle",
         "color": "text"
@@ -3258,7 +3258,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & gapless & shuffle | !eq & !normalise & crossfade & !gapless & shuffle | !eq & normalise & !crossfade & !gapless & shuffle | eq & !normalise & !crossfade & !gapless & shuffle | !eq & !normalise & crossfade & gapless & shuffle",
         "x": 40,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "shuffle",
         "color": "text"
@@ -3267,7 +3267,7 @@
         "type": "icon",
         "if": "!eq & normalise & !crossfade & gapless & shuffle | !eq & normalise & crossfade & !gapless & shuffle | eq & !normalise & !crossfade & gapless & shuffle | eq & !normalise & crossfade & !gapless & shuffle | eq & normalise & !crossfade & !gapless & shuffle | !eq & normalise & crossfade & gapless & shuffle | eq & !normalise & crossfade & gapless & shuffle",
         "x": 64,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "shuffle",
         "color": "text"
@@ -3276,7 +3276,7 @@
         "type": "icon",
         "if": "eq & normalise & !crossfade & gapless & shuffle | eq & normalise & crossfade & !gapless & shuffle | eq & normalise & crossfade & gapless & shuffle",
         "x": 88,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "shuffle",
         "color": "text"
@@ -3285,7 +3285,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & !shuffle & repeat_one",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat_one",
         "color": "text"
@@ -3294,7 +3294,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat",
         "color": "text"
@@ -3303,7 +3303,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & shuffle & repeat_one | !eq & !normalise & !crossfade & gapless & !shuffle & repeat_one | !eq & !normalise & crossfade & !gapless & !shuffle & repeat_one | !eq & normalise & !crossfade & !gapless & !shuffle & repeat_one | eq & !normalise & !crossfade & !gapless & !shuffle & repeat_one | !eq & !normalise & crossfade & gapless & !shuffle & repeat_one",
         "x": 40,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat_one",
         "color": "text"
@@ -3312,7 +3312,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one | !eq & !normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one | !eq & !normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one | !eq & normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one | eq & !normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one | !eq & !normalise & crossfade & gapless & !shuffle & repeat & !repeat_one",
         "x": 40,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat",
         "color": "text"
@@ -3321,7 +3321,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & gapless & shuffle & repeat_one | !eq & !normalise & crossfade & !gapless & shuffle & repeat_one | !eq & normalise & !crossfade & !gapless & shuffle & repeat_one | !eq & normalise & !crossfade & gapless & !shuffle & repeat_one | !eq & normalise & crossfade & !gapless & !shuffle & repeat_one | eq & !normalise & !crossfade & !gapless & shuffle & repeat_one | eq & !normalise & !crossfade & gapless & !shuffle & repeat_one | eq & !normalise & crossfade & !gapless & !shuffle & repeat_one | eq & normalise & !crossfade & !gapless & !shuffle & repeat_one | !eq & !normalise & crossfade & gapless & shuffle & repeat_one | !eq & normalise & crossfade & gapless & !shuffle & repeat_one | eq & !normalise & crossfade & gapless & !shuffle & repeat_one",
         "x": 64,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat_one",
         "color": "text"
@@ -3330,7 +3330,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & gapless & shuffle & repeat & !repeat_one | !eq & !normalise & crossfade & !gapless & shuffle & repeat & !repeat_one | !eq & normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one | !eq & normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one | !eq & normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one | eq & !normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one | eq & !normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one | eq & !normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one | eq & normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one | !eq & !normalise & crossfade & gapless & shuffle & repeat & !repeat_one | !eq & normalise & crossfade & gapless & !shuffle & repeat & !repeat_one | eq & !normalise & crossfade & gapless & !shuffle & repeat & !repeat_one",
         "x": 64,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat",
         "color": "text"
@@ -3339,7 +3339,7 @@
         "type": "icon",
         "if": "!eq & normalise & !crossfade & gapless & shuffle & repeat_one | !eq & normalise & crossfade & !gapless & shuffle & repeat_one | eq & !normalise & !crossfade & gapless & shuffle & repeat_one | eq & !normalise & crossfade & !gapless & shuffle & repeat_one | eq & normalise & !crossfade & !gapless & shuffle & repeat_one | eq & normalise & !crossfade & gapless & !shuffle & repeat_one | eq & normalise & crossfade & !gapless & !shuffle & repeat_one | !eq & normalise & crossfade & gapless & shuffle & repeat_one | eq & !normalise & crossfade & gapless & shuffle & repeat_one | eq & normalise & crossfade & gapless & !shuffle & repeat_one",
         "x": 88,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat_one",
         "color": "text"
@@ -3348,7 +3348,7 @@
         "type": "icon",
         "if": "!eq & normalise & !crossfade & gapless & shuffle & repeat & !repeat_one | !eq & normalise & crossfade & !gapless & shuffle & repeat & !repeat_one | eq & !normalise & !crossfade & gapless & shuffle & repeat & !repeat_one | eq & !normalise & crossfade & !gapless & shuffle & repeat & !repeat_one | eq & normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one | eq & normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one | eq & normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one | !eq & normalise & crossfade & gapless & shuffle & repeat & !repeat_one | eq & !normalise & crossfade & gapless & shuffle & repeat & !repeat_one | eq & normalise & crossfade & gapless & !shuffle & repeat & !repeat_one",
         "x": 88,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat",
         "color": "text"
@@ -3357,7 +3357,7 @@
         "type": "icon",
         "if": "eq & normalise & !crossfade & gapless & shuffle & repeat_one | eq & normalise & crossfade & !gapless & shuffle & repeat_one | eq & normalise & crossfade & gapless & shuffle & repeat_one",
         "x": 112,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat_one",
         "color": "text"
@@ -3366,7 +3366,7 @@
         "type": "icon",
         "if": "eq & normalise & !crossfade & gapless & shuffle & repeat & !repeat_one | eq & normalise & crossfade & !gapless & shuffle & repeat & !repeat_one | eq & normalise & crossfade & gapless & shuffle & repeat & !repeat_one",
         "x": 112,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "repeat",
         "color": "text"
@@ -3375,7 +3375,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep",
         "x": 16,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "moon",
         "color": "text"
@@ -3384,7 +3384,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | !eq & !normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | !eq & !normalise & !crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & !crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & normalise & !crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep | eq & !normalise & !crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & !crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | !eq & !normalise & crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep",
         "x": 40,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "moon",
         "color": "text"
@@ -3393,7 +3393,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | !eq & !normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | !eq & !normalise & !crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | !eq & !normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | !eq & !normalise & !crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | !eq & !normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | !eq & !normalise & crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | !eq & normalise & !crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | !eq & normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | !eq & normalise & !crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | !eq & normalise & !crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & normalise & crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep | eq & !normalise & !crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | eq & !normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | eq & !normalise & !crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | eq & !normalise & !crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep | eq & !normalise & crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep | eq & normalise & !crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & !crossfade & !gapless & shuffle & repeat & repeat_one & sleep | !eq & !normalise & !crossfade & gapless & !shuffle & repeat & repeat_one & sleep | !eq & !normalise & crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | !eq & !normalise & crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | !eq & !normalise & crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | !eq & !normalise & crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | !eq & normalise & !crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | !eq & normalise & crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep | eq & !normalise & !crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | eq & !normalise & crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & crossfade & gapless & !shuffle & repeat & repeat_one & sleep",
         "x": 64,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "moon",
         "color": "text"
@@ -3402,7 +3402,7 @@
         "type": "icon",
         "if": "!eq & !normalise & !crossfade & gapless & shuffle & !repeat & repeat_one & sleep | !eq & !normalise & !crossfade & gapless & shuffle & repeat & !repeat_one & sleep | !eq & !normalise & crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | !eq & !normalise & crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | !eq & normalise & !crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | !eq & normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | !eq & normalise & !crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | !eq & normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | !eq & normalise & !crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | !eq & normalise & crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | !eq & normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | !eq & normalise & crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | eq & !normalise & !crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | eq & !normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | eq & !normalise & !crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | eq & !normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | eq & !normalise & !crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | eq & !normalise & crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | eq & !normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | eq & !normalise & crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | eq & normalise & !crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | eq & normalise & !crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | eq & normalise & !crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | eq & normalise & !crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep | eq & normalise & crossfade & !gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & !crossfade & gapless & shuffle & repeat & repeat_one & sleep | !eq & !normalise & crossfade & !gapless & shuffle & repeat & repeat_one & sleep | !eq & !normalise & crossfade & gapless & shuffle & !repeat & repeat_one & sleep | !eq & !normalise & crossfade & gapless & shuffle & repeat & !repeat_one & sleep | !eq & normalise & !crossfade & !gapless & shuffle & repeat & repeat_one & sleep | !eq & normalise & !crossfade & gapless & !shuffle & repeat & repeat_one & sleep | !eq & normalise & crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | !eq & normalise & crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | !eq & normalise & crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | !eq & normalise & crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | eq & !normalise & !crossfade & !gapless & shuffle & repeat & repeat_one & sleep | eq & !normalise & !crossfade & gapless & !shuffle & repeat & repeat_one & sleep | eq & !normalise & crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | eq & !normalise & crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | eq & !normalise & crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | eq & !normalise & crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | eq & normalise & !crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | eq & normalise & crossfade & gapless & !shuffle & !repeat & !repeat_one & sleep | !eq & !normalise & crossfade & gapless & shuffle & repeat & repeat_one & sleep | !eq & normalise & crossfade & gapless & !shuffle & repeat & repeat_one & sleep | eq & !normalise & crossfade & gapless & !shuffle & repeat & repeat_one & sleep",
         "x": 88,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "moon",
         "color": "text"
@@ -3411,7 +3411,7 @@
         "type": "icon",
         "if": "!eq & normalise & !crossfade & gapless & shuffle & !repeat & repeat_one & sleep | !eq & normalise & !crossfade & gapless & shuffle & repeat & !repeat_one & sleep | !eq & normalise & crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | !eq & normalise & crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | eq & !normalise & !crossfade & gapless & shuffle & !repeat & repeat_one & sleep | eq & !normalise & !crossfade & gapless & shuffle & repeat & !repeat_one & sleep | eq & !normalise & crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | eq & !normalise & crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | eq & normalise & !crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | eq & normalise & !crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | eq & normalise & !crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | eq & normalise & !crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | eq & normalise & !crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | eq & normalise & crossfade & !gapless & !shuffle & !repeat & repeat_one & sleep | eq & normalise & crossfade & !gapless & !shuffle & repeat & !repeat_one & sleep | eq & normalise & crossfade & !gapless & shuffle & !repeat & !repeat_one & sleep | !eq & normalise & !crossfade & gapless & shuffle & repeat & repeat_one & sleep | !eq & normalise & crossfade & !gapless & shuffle & repeat & repeat_one & sleep | !eq & normalise & crossfade & gapless & shuffle & !repeat & repeat_one & sleep | !eq & normalise & crossfade & gapless & shuffle & repeat & !repeat_one & sleep | eq & !normalise & !crossfade & gapless & shuffle & repeat & repeat_one & sleep | eq & !normalise & crossfade & !gapless & shuffle & repeat & repeat_one & sleep | eq & !normalise & crossfade & gapless & shuffle & !repeat & repeat_one & sleep | eq & !normalise & crossfade & gapless & shuffle & repeat & !repeat_one & sleep | eq & normalise & !crossfade & !gapless & shuffle & repeat & repeat_one & sleep | eq & normalise & !crossfade & gapless & !shuffle & repeat & repeat_one & sleep | eq & normalise & crossfade & !gapless & !shuffle & repeat & repeat_one & sleep | eq & normalise & crossfade & gapless & !shuffle & !repeat & repeat_one & sleep | eq & normalise & crossfade & gapless & !shuffle & repeat & !repeat_one & sleep | eq & normalise & crossfade & gapless & shuffle & !repeat & !repeat_one & sleep | !eq & normalise & crossfade & gapless & shuffle & repeat & repeat_one & sleep | eq & !normalise & crossfade & gapless & shuffle & repeat & repeat_one & sleep | eq & normalise & crossfade & gapless & !shuffle & repeat & repeat_one & sleep",
         "x": 112,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "moon",
         "color": "text"
@@ -3420,7 +3420,7 @@
         "type": "icon",
         "if": "eq & normalise & !crossfade & gapless & shuffle & !repeat & repeat_one & sleep | eq & normalise & !crossfade & gapless & shuffle & repeat & !repeat_one & sleep | eq & normalise & crossfade & !gapless & shuffle & !repeat & repeat_one & sleep | eq & normalise & crossfade & !gapless & shuffle & repeat & !repeat_one & sleep | eq & normalise & !crossfade & gapless & shuffle & repeat & repeat_one & sleep | eq & normalise & crossfade & !gapless & shuffle & repeat & repeat_one & sleep | eq & normalise & crossfade & gapless & shuffle & !repeat & repeat_one & sleep | eq & normalise & crossfade & gapless & shuffle & repeat & !repeat_one & sleep | eq & normalise & crossfade & gapless & shuffle & repeat & repeat_one & sleep",
         "x": 136,
-        "y": 224,
+        "y": 228,
         "size": 22,
         "icon": "moon",
         "color": "text"
@@ -3428,7 +3428,7 @@
       {
         "type": "bar",
         "x": 16,
-        "y": 262,
+        "y": 268,
         "w": 448,
         "h": 6,
         "value": "progress",
@@ -3441,7 +3441,7 @@
       {
         "type": "text",
         "x": 16,
-        "y": 284,
+        "y": 290,
         "w": 70,
         "h": 20,
         "text": "{elapsed}",
@@ -3453,7 +3453,7 @@
         "type": "text",
         "if": "!live",
         "x": 120,
-        "y": 284,
+        "y": 290,
         "w": 240,
         "h": 20,
         "text": "{queue_index} / {queue_length}",
@@ -3464,7 +3464,7 @@
       {
         "type": "text",
         "x": 390,
-        "y": 284,
+        "y": 290,
         "w": 70,
         "h": 20,
         "text": "{remaining}",
