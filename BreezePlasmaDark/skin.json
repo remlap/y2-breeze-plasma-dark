@@ -537,6 +537,19 @@
         "scroll": true
       },
       {
+        "type": "text",
+        "if": "numbered & !has_detail & !play_all & !shuffle_all",
+        "x": 336,
+        "y": 0,
+        "w": 104,
+        "h": 36,
+        "text": "{row_duration}",
+        "font": "small",
+        "color": "text",
+        "align": "right",
+        "scroll": true
+      },
+      {
         "type": "icon",
         "if": "current & !check & !toggle",
         "x": 446,
@@ -781,6 +794,19 @@
         "scroll": true
       },
       {
+        "type": "text",
+        "if": "numbered & !has_detail & !play_all & !shuffle_all",
+        "x": 336,
+        "y": 0,
+        "w": 104,
+        "h": 36,
+        "text": "{row_duration}",
+        "font": "small",
+        "color": "muted",
+        "align": "right",
+        "scroll": true
+      },
+      {
         "type": "icon",
         "if": "current & !check & !toggle",
         "x": 446,
@@ -1008,6 +1034,19 @@
         "w": 94,
         "h": 36,
         "text": "{detail}",
+        "font": "small",
+        "color": "text",
+        "align": "right",
+        "scroll": true
+      },
+      {
+        "type": "text",
+        "if": "numbered & !has_detail & !play_all & !shuffle_all",
+        "x": 336,
+        "y": 0,
+        "w": 104,
+        "h": 36,
+        "text": "{row_duration}",
         "font": "small",
         "color": "text",
         "align": "right",
@@ -3436,27 +3475,27 @@
       },
       {
         "type": "icon",
-          "if": "output_headphones",
-          "x": 12,
-          "y": 318,
+        "if": "output_headphones",
+        "x": 12,
+        "y": 318,
         "size": 22,
         "icon": "headphones",
         "color": "muted"
       },
       {
         "type": "icon",
-          "if": "output_speaker",
-          "x": 12,
-          "y": 318,
+        "if": "output_speaker",
+        "x": 12,
+        "y": 318,
         "size": 22,
         "icon": "speaker",
         "color": "muted"
       },
       {
         "type": "icon",
-          "if": "output_bluetooth",
-          "x": 12,
-          "y": 318,
+        "if": "output_bluetooth",
+        "x": 12,
+        "y": 318,
         "size": 22,
         "icon": "bluetooth",
         "color": "muted"
@@ -3464,10 +3503,10 @@
       {
         "type": "text",
         "x": 40,
-          "y": 317,
-          "w": 280,
-          "h": 22,
-          "text": "{output}",
+        "y": 317,
+        "w": 280,
+        "h": 22,
+        "text": "{output}",
         "font": "body",
         "color": "muted",
         "scroll": true
